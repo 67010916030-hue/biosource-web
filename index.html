@@ -3,19 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="BioSource ตลาดสารสกัดสกินแคร์และเวชสำอาง B2B สำหรับโรงงาน OEM เจ้าของแบรนด์ ทีม R&D และคลินิก">
+<meta name="theme-color" content="#021325">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://*.supabase.co wss://*.supabase.co; object-src 'none'; base-uri 'self'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2l12 7v14l-12 7-12-7V9z' fill='%232FFACA'/%3E%3Cpath d='M16 9c-4 3-5 8-1 14 5-1 8-6 5-12-1-1-2-2-4-2z' fill='%23021325'/%3E%3C/svg%3E">
 <title>BioSource – ช้อปปิ้งสารสกัดสกินแคร์และเวชสำอาง B2B</title>
 <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #ffffff;
-    --bg2: #f4f4f2;
-    --tx: #242624;
+    --bg2: #eefcf7;
+    --tx: #021325;
     --mut: #6b6e6b;
     --bd: #e4e5e3;
-    --orange: #ff4500;
-    --orange-dark: #d93800;
-    --graphite: #242624;
-    --toxic: #c2ff01;
+    --orange: #0A8A70;
+    --orange-dark: #06604F;
+    --graphite: #021325;
+    --toxic: #2FFACA;
     --teal: #009688;
   }
   * { box-sizing: border-box; }
@@ -23,7 +27,7 @@
   button, input, select, textarea { font: inherit; color: inherit; }
 
   /* Top Utility Bar (Graphite) */
-  .util-bar { background: var(--graphite); color: rgba(255,255,255,0.92); font-size: 12px; padding: 5px 16px; border-bottom: 1px solid rgba(194,255,1,0.2); }
+  .util-bar { background: var(--graphite); color: rgba(255,255,255,0.92); font-size: 12px; padding: 5px 16px; border-bottom: 1px solid rgba(47,250,202,0.2); }
   .util-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
   .util-links { display: flex; align-items: center; gap: 10px; }
   .util-links a { color: #fff; text-decoration: none; cursor: pointer; }
@@ -31,7 +35,7 @@
   .util-links span.div { opacity: 0.35; }
 
   /* Main Header (Orange Gradient) */
-  .main-hdr { background: linear-gradient(180deg, var(--orange-dark) 0%, var(--orange) 100%); color: #fff; padding: 12px 16px 14px; position: sticky; top: 0; z-index: 15; box-shadow: 0 3px 10px rgba(36,38,36,0.18); }
+  .main-hdr { background: linear-gradient(180deg, var(--orange-dark) 0%, var(--orange) 100%); color: #fff; padding: 12px 16px 14px; position: sticky; top: 0; z-index: 15; box-shadow: 0 3px 10px rgba(2,19,37,0.18); }
   .hdr-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; gap: 20px; }
   .brand-logo { font-size: 24px; font-weight: 700; display: flex; align-items: center; gap: 8px; cursor: pointer; white-space: nowrap; }
   .search-wrap { flex: 1; }
@@ -45,15 +49,15 @@
   .hdr-actions { display: flex; align-items: center; gap: 16px; }
   .hdr-icon { position: relative; cursor: pointer; font-size: 22px; display: flex; align-items: center; gap: 6px; background: none; border: 0; color: #fff; padding: 4px; }
   .hdr-badge { position: absolute; top: -4px; right: -8px; background: var(--toxic); color: var(--graphite); border: 1.5px solid var(--graphite); font-size: 11px; font-weight: 700; padding: 0 5px; border-radius: 10px; line-height: 1.3; }
-  .me-pill { display: flex; align-items: center; gap: 6px; background: var(--graphite); color: #fff; padding: 5px 13px; border-radius: 20px; font-size: 13.5px; cursor: pointer; border: 1px solid rgba(194,255,1,0.45); }
-  .me-pill:hover { background: #333633; color: var(--toxic); }
+  .me-pill { display: flex; align-items: center; gap: 6px; background: var(--graphite); color: #fff; padding: 5px 13px; border-radius: 20px; font-size: 13.5px; cursor: pointer; border: 1px solid rgba(47,250,202,0.45); }
+  .me-pill:hover { background: #0B3B52; color: var(--toxic); }
 
   main { max-width: 1200px; margin: 0 auto; padding: 14px 16px 40px; }
 
   /* Hero Banners (Orange + Graphite + Toxic) */
   .hero-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 8px; margin-bottom: 14px; }
   @media (max-width: 768px) { .hero-grid { grid-template-columns: 1fr; } }
-  .hero-big { background: linear-gradient(125deg, var(--graphite) 0%, #323632 48%, var(--orange) 100%); border-radius: 8px; padding: 24px 28px; color: #fff; display: flex; flex-direction: column; justify-content: center; min-height: 215px; border: 1px solid rgba(194,255,1,0.25); }
+  .hero-big { background: linear-gradient(125deg, var(--graphite) 0%, #0B3B52 48%, var(--orange) 100%); border-radius: 8px; padding: 24px 28px; color: #fff; display: flex; flex-direction: column; justify-content: center; min-height: 215px; border: 1px solid rgba(47,250,202,0.25); }
   .hero-right { display: grid; gap: 8px; }
   .hero-small { border-radius: 8px; padding: 16px 20px; display: flex; flex-direction: column; justify-content: center; }
 
@@ -78,7 +82,7 @@
 
   .prod-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(195px, 1fr)); gap: 10px; }
   .card { background: #fff; border: 1px solid var(--bd); border-radius: 6px; overflow: hidden; cursor: pointer; display: flex; flex-direction: column; transition: 0.15s; }
-  .card:hover { transform: translateY(-2px); border-color: var(--orange); box-shadow: 0 4px 14px rgba(255,69,0,0.14); }
+  .card:hover { transform: translateY(-2px); border-color: var(--orange); box-shadow: 0 4px 14px rgba(10,138,112,0.16); }
   .card .im { height: 140px; background: #fafafa; position: relative; overflow: hidden; }
   .card .bd { padding: 10px; flex: 1; display: flex; flex-direction: column; }
   .card h4 { margin: 0 0 3px; font-size: 14px; font-weight: 600; line-height: 1.35; color: var(--graphite); }
@@ -93,8 +97,8 @@
 
   /* หน้าร้านค้าสไตล์ Facebook Page + Shopee */
   .fb-shop-wrap { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,0.08); margin-bottom: 14px; }
-  .fb-cover { height: 175px; background: linear-gradient(120deg, var(--graphite) 0%, #333633 55%, var(--orange) 100%); position: relative; padding: 16px 24px; color: #fff; display: flex; flex-direction: column; justify-content: space-between; }
-  .fb-cover-badge { background: rgba(36,38,36,0.75); border: 1px solid var(--toxic); color: var(--toxic); padding: 4px 12px; border-radius: 20px; font-size: 12px; width: fit-content; }
+  .fb-cover { height: 175px; background: linear-gradient(120deg, var(--graphite) 0%, #0B3B52 55%, var(--orange) 100%); position: relative; padding: 16px 24px; color: #fff; display: flex; flex-direction: column; justify-content: space-between; }
+  .fb-cover-badge { background: rgba(2,19,37,0.75); border: 1px solid var(--toxic); color: var(--toxic); padding: 4px 12px; border-radius: 20px; font-size: 12px; width: fit-content; }
   .fb-profile-bar { padding: 0 24px 16px; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 14px; margin-top: -36px; position: relative; }
   .fb-avatar-box { display: flex; align-items: flex-end; gap: 14px; }
   .fb-avatar { width: 86px; height: 86px; border-radius: 50%; background: var(--graphite); border: 4px solid #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.18); display: flex; align-items: center; justify-content: center; font-size: 30px; font-weight: 700; color: var(--toxic); position: relative; }
@@ -118,7 +122,7 @@
   .shp-thumb { width: 58px; height: 58px; border-radius: 6px; border: 1px solid var(--bd); overflow: hidden; flex-shrink: 0; background: #fafafa; }
 
   /* ไทม์ไลน์ติดตามพัสดุสไตล์ Shopee */
-  .trk-guarantee { background: #f3f9e6; color: var(--graphite); border: 1px solid #d4ed9b; padding: 10px 12px; border-radius: 8px; font-size: 12.5px; margin: 10px 0; display: flex; gap: 8px; align-items: flex-start; }
+  .trk-guarantee { background: #eafff7; color: var(--graphite); border: 1px solid #a9efd8; padding: 10px 12px; border-radius: 8px; font-size: 12.5px; margin: 10px 0; display: flex; gap: 8px; align-items: flex-start; }
   .trk-carrier { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-top: 1px solid var(--bd); border-bottom: 1px solid var(--bd); }
   .tl-list { margin-top: 16px; padding-left: 6px; }
   .tl-row { display: flex; gap: 14px; position: relative; padding-bottom: 20px; }
@@ -130,20 +134,20 @@
   .tl-row:last-child .tl-line { display: none; }
   .tl-content { flex: 1; font-size: 13px; }
   .tl-row.active .tl-title { color: var(--orange); font-weight: 600; }
-  .tl-note-box { background: #fff3ee; color: var(--orange-dark); padding: 8px 10px; border-radius: 6px; font-size: 12px; margin-top: 6px; }
+  .tl-note-box { background: #e8fbf4; color: var(--orange-dark); padding: 8px 10px; border-radius: 6px; font-size: 12px; margin-top: 6px; }
 
   /* หน้า "ฉัน" (Me Page) */
   .me-wrap { max-width: 720px; margin: 0 auto; }
-  .me-header { background: linear-gradient(135deg, var(--graphite) 0%, #333633 55%, var(--orange) 100%); color: #fff; padding: 20px; border-radius: 12px 12px 0 0; }
+  .me-header { background: linear-gradient(135deg, var(--graphite) 0%, #0B3B52 55%, var(--orange) 100%); color: #fff; padding: 20px; border-radius: 12px 12px 0 0; }
   .me-top-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
   .me-profile { display: flex; align-items: center; gap: 14px; }
   .me-avatar { width: 62px; height: 62px; border-radius: 50%; background: var(--graphite); color: var(--toxic); font-size: 22px; display: flex; align-items: center; justify-content: center; border: 2.5px solid var(--toxic); font-weight: 700; }
-  .me-vip-bar { background: rgba(36,38,36,0.65); border: 1px solid rgba(194,255,1,0.35); border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: flex; justify-content: space-between; align-items: center; font-size: 13px; cursor: pointer; }
+  .me-vip-bar { background: rgba(2,19,37,0.65); border: 1px solid rgba(47,250,202,0.35); border-radius: 8px; padding: 8px 14px; margin-top: 14px; display: flex; justify-content: space-between; align-items: center; font-size: 13px; cursor: pointer; }
   .me-card { background: #fff; border-radius: 10px; padding: 16px; margin-bottom: 10px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
   .me-card-hdr { display: flex; justify-content: space-between; align-items: center; font-weight: 600; font-size: 15px; margin-bottom: 14px; }
   .me-grid-dynamic { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px; text-align: center; }
   .me-icon-btn { cursor: pointer; padding: 8px 4px; border-radius: 8px; transition: 0.15s; position: relative; }
-  .me-icon-btn:hover { background: #fff5f0; color: var(--orange); }
+  .me-icon-btn:hover { background: #ecfdf8; color: var(--orange); }
   .me-icon-btn i { font-style: normal; font-size: 24px; display: block; margin-bottom: 4px; }
   .me-icon-btn span { font-size: 12px; display: block; }
   .me-cnt { position: absolute; top: 4px; right: 20%; background: var(--orange); color: #fff; font-size: 10px; font-weight: 700; padding: 0 5px; border-radius: 10px; }
@@ -165,7 +169,7 @@
   .bar-lbl { font-size: 12px; color: var(--mut); margin-top: 6px; text-align: center; }
 
   /* Upload Image Box */
-  .img-upload-box { border: 1.5px dashed var(--orange); background: #fff8f5; border-radius: 8px; padding: 10px 14px; display: flex; align-items: center; gap: 12px; margin: 8px 0; }
+  .img-upload-box { border: 1.5px dashed var(--orange); background: #f2fffb; border-radius: 8px; padding: 10px 14px; display: flex; align-items: center; gap: 12px; margin: 8px 0; }
   .img-prev { width: 54px; height: 54px; border-radius: 6px; border: 1px solid var(--bd); background: #fff; display: flex; align-items: center; justify-content: center; overflow: hidden; flex-shrink: 0; font-size: 22px; }
   .img-prev img { width: 100%; height: 100%; object-fit: cover; }
 
@@ -191,27 +195,53 @@
   input, select, textarea { border: 1px solid var(--bd); border-radius: 6px; padding: 8px 12px; background: #fff; }
   .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 8px 0; }
 
-  #mod { position: fixed; inset: 0; background: rgba(36,38,36,0.65); display: none; align-items: center; justify-content: center; z-index: 30; padding: 12px; }
+  #mod { position: fixed; inset: 0; background: rgba(2,19,37,0.65); display: none; align-items: center; justify-content: center; z-index: 30; padding: 12px; }
   #mod > div { background: #fff; border-radius: 12px; max-width: 580px; width: 100%; max-height: 88vh; overflow-y: auto; padding: 20px; }
   .chat-box { background: #f4f4f2; border-radius: 8px; padding: 12px; height: 220px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; margin: 8px 0; }
   .msg { max-width: 78%; padding: 8px 12px; border-radius: 10px; font-size: 13.5px; }
   .msg.me { background: var(--graphite); color: var(--toxic); align-self: flex-end; }
   .msg.ot { background: #fff; border: 1px solid var(--bd); align-self: flex-start; }
   #toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--graphite); color: var(--toxic); border: 1px solid var(--toxic); padding: 10px 20px; border-radius: 20px; display: none; z-index: 40; font-size: 13.5px; font-weight: 500; }
+
+  .main-hdr { background: linear-gradient(180deg, #021325 0%, #06304a 100%); }
+  .util-bar { background: #010d1a; }
+  .au-top{background:#fff;border-bottom:1px solid var(--bd);padding:14px 24px}
+  .au-top .in{max-width:1000px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+  .au-bg{min-height:calc(100vh - 62px);background:linear-gradient(120deg,#021325,#0A8A70);display:flex;align-items:center}
+  .au-in{max-width:1000px;width:100%;margin:0 auto;padding:32px 20px;display:grid;grid-template-columns:1fr 380px;gap:40px;align-items:center}
+  @media (max-width:768px){.au-in{grid-template-columns:1fr}.au-brand{display:none}}
+  .au-brand{color:#fff;text-align:center}
+  .au-card{background:#fff;border-radius:6px;padding:26px 28px;box-shadow:0 3px 14px rgba(0,0,0,.18)}
+  .au-card input:not([type=checkbox]){width:100%;padding:11px 12px;margin-bottom:12px;border-radius:3px}
+  .au-card .btn{width:100%;padding:11px;border-radius:3px}
+  .au-err{color:#b91c1c;font-size:12.5px;min-height:18px;margin-bottom:6px}
+  .au-sw{text-align:center;color:var(--mut);font-size:13px;margin-top:16px}
+  .au-sw a{color:var(--orange);cursor:pointer;font-weight:600}
 </style>
 </head>
 <body>
 
 <div id="root"></div>
+<noscript><p style="padding:24px;font-family:sans-serif">กรุณาเปิดใช้งาน JavaScript เพื่อใช้งาน BioSource</p></noscript>
 <div id="mod" onclick="if(event.target===this) closeModal()"><div id="mb"></div></div>
 <div id="toast"></div>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" crossorigin="anonymous"></script>
 <script>
-// ================= การตั้งค่าเชื่อมต่อ SUPABASE =================
 const SUPABASE_URL = 'https://ntwtdfeybcwhtwqnyoyt.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_3jVDqgpyZZOZXFCFDX3hGA_jBe44SSd';
 const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+
+// ===== ตั้งค่าก่อนเปิดขายจริง =====
+// ข้อมูลรับชำระเงิน (แสดงเมื่อปิดโหมดทดลองด้วย: update app_settings set value='off' where key='trial_payments')
+const CONFIG = {
+  payTitle: 'โอนผ่านพร้อมเพย์ / บัญชีธนาคาร',
+  payLines: [
+    'ชื่อบัญชี: (ใส่ชื่อบริษัท/ผู้รับเงิน)',
+    'พร้อมเพย์ / เลขที่บัญชี: (ใส่เลขที่)',
+    'โอนตามยอดรวมด้านบน แล้วแจ้งสลิปให้ทีมงานทางแชทหรืออีเมล (ใส่ช่องทางติดต่อ) ทีมงานจะยืนยันและแจ้งร้านค้าให้จัดส่ง'
+  ]
+};
 
 const $ = s => document.querySelector(s);
 const fmt = n => '฿' + Math.round(n).toLocaleString('th-TH');
@@ -225,68 +255,22 @@ const CATS = [
   ['nat', '🌿', 'สารสกัดธรรมชาติ']
 ];
 
-const SHOP_PROFILES = {
-  'Herbaria Lab': { code: 'HL', rating: '4.9', followers: '18.4k', bio: 'ผู้เชี่ยวชาญสารสกัดสมุนไพรและพฤกษศาสตร์เข้มข้น มาตรฐาน ISO 22716 พร้อมเอกสาร COA/MSDS ครบทุกล็อต', followed: false, posts: [
-    { time: '2 ชั่วโมงที่แล้ว', text: '🌿 ล็อตใหม่เข้าแล้ว! สารสกัดบัวบกเข้มข้น (Centella Asiatica Extract) ค่าสารสำคัญ Madecassoside สูงถึง 45% ละลายน้ำใส 100% เหมาะสำหรับเซรั่มลดสิวและปลอบประโลมผิว ทักแชทขอเอกสาร COA ได้เลยครับ' },
-    { time: 'เมื่อวานนี้', text: '📦 โปรโมชันสำหรับทีม R&D และโรงงาน OEM สั่งขนาดทดลอง 50g ครบ 3 รายการ จัดส่งฟรีทันทีทั่วประเทศ!' }
-  ]},
-  'ChemPure Thai': { code: 'CP', rating: '4.8', followers: '24.1k', bio: 'ผู้นำเข้าสารออกฤทธิ์บริสุทธิ์และวิตามินเกรดเวชสำอางจากยุโรปและญี่ปุ่น ส่งตรงโรงงานผลิตทั่วไทย', followed: true, posts: [
-    { time: '5 ชั่วโมงที่แล้ว', text: '✨ Niacinamide (วิตามินบี 3) เกรดบริสุทธิ์พิเศษ Low Nicotinic Acid ไม่ระคายเคืองผิว พร้อมส่งทั้งขนาด Sample 50g และถัง 25kg ราคาส่งโรงงาน' }
-  ]},
-  'BioNova Asia': { code: 'BN', rating: '4.9', followers: '12.9k', bio: 'นวัตกรรมสารสกัดกลุ่ม Anti-Aging เปปไทด์ และไฮยาลูรอนิกแอซิด ผ่านการทดสอบประสิทธิภาพทางคลินิก', followed: false, posts: [
-    { time: '1 วันที่แล้ว', text: '⏳ Retinaldehyde Active นวัตกรรมชะลอวัยและลดสิวที่ออกฤทธิ์ไวกว่าเรตินอลทั่วไป พร้อมผลทดสอบในมนุษย์' }
-  ]}
-};
+const SHOP_PROFILES = {};
 
 const SHOPS = Object.keys(SHOP_PROFILES);
 const BUYER_TYPES = { oem: 'โรงงาน OEM', brand: 'เจ้าของแบรนด์', rd: 'ทีม R&D', clinic: 'คลินิก/แพทย์' };
 
-// ข้อมูลสำรองกรณีโหลดจากฐานข้อมูลไม่สำเร็จหรือยังไม่มีข้อมูล
-const FALLBACK_PRODUCTS = [
-  { id: 1, n: 'สารสกัดบัวบกเข้มข้น', i: 'Centella Asiatica Extract', c: 'acne', s: SHOPS[0], lv: 1, p: 890, views: 1240, sold: 85, cost: 450, k: 'สิว ปลอบประโลม แดง', ok: 1 },
-  { id: 2, n: 'ไนอะซินาไมด์ เกรดบริสุทธิ์', i: 'Niacinamide (Vitamin B3)', c: 'white', s: SHOPS[1], lv: 1, p: 650, views: 2150, sold: 142, cost: 310, k: 'ฝ้า กระ รูขุมขน สิว', ok: 1 }
-];
+// เพิ่มรายการสินค้าสารสกัด 20 รายการ ครอบคลุมครบทุกหมวดหมู่
+let PRODUCTS = [];
 
-let PRODUCTS = [...FALLBACK_PRODUCTS];
-
-const DEFAULT_ORDERS = [
-  {
-    id: 'ORD-6902', pid: 3, shop: 'Herbaria Lab', item: 'สารสกัดชะเอมเทศ (Sample)', variant: '50g · พร้อม COA', qty: 1, total: 1200,
-    status: 'topay', statusLabel: 'รอชำระเงิน',
-    shipTime: 'วันนี้ 6:30 PM', shipShort: 'รอชำระเงินผ่าน QR PromptPay', shipDesc: 'กรุณาสแกน QR PromptPay ภายใน 24 ชม. เพื่อให้ร้านค้าจัดส่ง',
-    carrier: 'J&T Express การจัดส่งมาตรฐาน', tracking: 'รอออกเลขพัสดุ', estDate: '14 ธ.ค. – 17 ธ.ค.',
-    timeline: [
-      { time: 'วันนี้ 6:30 PM', title: 'สร้างคำสั่งซื้อสำเร็จ', desc: 'รอการชำระเงินผ่านระบบ BioSource Escrow', active: true }
-    ],
-    buyer: 'คุณ (ผู้ซื้อทดสอบ)'
-  },
-  {
-    id: 'ORD-6901', pid: 2, shop: 'ChemPure Thai', item: 'ไนอะซินาไมด์ เกรดบริสุทธิ์', variant: '100g · เกรดบริสุทธิ์', qty: 2, total: 1300,
-    status: 'toship', statusLabel: 'ที่ต้องจัดส่ง',
-    shipTime: 'วันนี้ 5:10 PM', shipShort: 'ผู้ส่งกำลังเตรียมพัสดุ', shipDesc: 'ร้านค้ากำลังแพ็กสินค้าและแนบเอกสาร COA/MSDS ตัวจริง',
-    carrier: 'Kerry Express การจัดส่งมาตรฐาน', tracking: 'TH884129044', estDate: '13 ธ.ค. – 15 ธ.ค.',
-    timeline: [
-      { time: 'วันนี้ 5:10 PM', title: 'ผู้ส่งกำลังเตรียมพัสดุ', desc: 'กำลังจัดเตรียมสารสกัดควบคุมอุณหภูมิพร้อมใบเซอร์', active: true },
-      { time: 'วันนี้ 4:45 PM', title: 'ชำระเงินสำเร็จ', desc: 'ยืนยันยอดชำระผ่าน QR PromptPay เรียบร้อย', active: false }
-    ],
-    buyer: 'คุณ (ผู้ซื้อทดสอบ)'
-  }
-];
-
-const DEFAULT_CHATS = [
-  { id: 1, shop: 'Herbaria Lab', buyer: 'คุณ (ผู้ซื้อทดสอบ)', msgs: [
-    { from: 'buyer', text: 'สวัสดีครับ สนใจสารสกัดบัวบกเข้มข้น ตัวนี้ใช้ในสูตรเซรั่มน้ำใสได้ไหมครับ?' },
-    { from: 'sup', text: 'สวัสดีค่ะ ใช้ได้ค่ะ ละลายน้ำได้ดี 100% แนะนำใส่ที่ 0.5-2% ค่ะ หากต้องการสั่งล็อตใหญ่ทักขอราคาส่งในแชทนี้ได้เลยนะคะ' }
-  ]},
-  { id: 2, shop: 'ChemPure Thai', buyer: 'คุณ (ผู้ซื้อทดสอบ)', msgs: [
-    { from: 'buyer', text: 'ขอใบเสนอราคา ไนอะซินาไมด์ 25 กิโลกรัม ส่งโรงงานปทุมธานีครับ' },
-    { from: 'sup', text: 'รับทราบครับ ตรวจสอบใบอนุญาต OEM เรียบร้อย เสนอราคาพิเศษที่ 2,850 บาท/กก. พร้อมส่งเอกสาร COA ล็อตล่าสุดครับ' }
-  ]}
-];
+const ART_COLORS = {
+  1: '#2e9e6b', 2: '#0A8A70', 3: '#b9822b', 4: '#e0523a', 5: '#4b5563',
+  6: '#7a4fb8', 7: '#0284c7', 8: '#d97706', 9: '#db2777', 10: '#ea580c',
+  11: '#16a34a', 12: '#2563eb', 13: '#059669', 14: '#4f46e5', 15: '#dc2626',
+  16: '#52525b', 17: '#0d9488', 18: '#64748b', 19: '#65a30d', 20: '#15803d'
+};
 
 const STATE = {
-  dbConnected: false,
-  loading: true,
   view: 'shop',
   activeShop: SHOPS[0],
   shopTab: 'products',
@@ -298,16 +282,8 @@ const STATE = {
   v: 0,
   vt: 'oem',
   cart: [],
-  orders: [...DEFAULT_ORDERS],
-  chats: [...DEFAULT_CHATS],
-  qBuyer: [
-    { id: 101, name: 'บจก. สกินแล็บ โปรดักชั่น', doc: 'ใบอนุญาตสถานที่ผลิตเครื่องสำอาง (อย.) เลขที่ 13-1-680012', type: 'โรงงาน OEM' },
-    { id: 102, name: 'คลินิกเวชกรรม ดร.วิชญ์', doc: 'ใบประกอบวิชาชีพเวชกรรม + ใบอนุญาตสถานพยาบาล', type: 'คลินิก/แพทย์' }
-  ],
-  qSup: [
-    { id: 201, name: 'BioNova Asia', doc: 'ใบอนุญาตนำเข้าวัตถุดิบเครื่องสำอาง + GMP + COA เรตินัลดีไฮด์' },
-    { id: 202, name: 'PureHerb Thailand', doc: 'ใบรับรองมาตรฐานโรงงานสกัด ISO 22716 + MSDS สารสกัดใบบัวบก' }
-  ],
+  orders: [], chats: [], qBuyer: [], qSup: [],
+
   sh: SHOPS[0],
   supTab: 'products',
   supNewImg: '',
@@ -316,118 +292,7 @@ const STATE = {
   rid: 300
 };
 
-// ================= ฟังก์ชันซิงค์ข้อมูลกับ SUPABASE =================
-function mapOrderFromDb(r) {
-  return {
-    id: r.id,
-    pid: r.pid,
-    shop: r.shop,
-    item: r.item,
-    variant: r.variant,
-    qty: r.qty,
-    total: Number(r.total || 0),
-    status: r.status,
-    statusLabel: r.status_label || r.statusLabel || '',
-    shipTime: r.ship_time || r.shipTime || '',
-    shipShort: r.ship_short || r.shipShort || '',
-    shipDesc: r.ship_desc || r.shipDesc || '',
-    carrier: r.carrier || '',
-    tracking: r.tracking || '',
-    estDate: r.est_date || r.estDate || '',
-    timeline: Array.isArray(r.timeline) ? r.timeline : [],
-    buyer: r.buyer || 'คุณ (ผู้ซื้อทดสอบ)'
-  };
-}
-
-function mapOrderToDb(o) {
-  return {
-    id: o.id,
-    pid: o.pid,
-    shop: o.shop,
-    item: o.item,
-    variant: o.variant,
-    qty: o.qty,
-    total: o.total,
-    status: o.status,
-    status_label: o.statusLabel,
-    ship_time: o.shipTime,
-    ship_short: o.shipShort,
-    ship_desc: o.shipDesc,
-    carrier: o.carrier,
-    tracking: o.tracking,
-    est_date: o.estDate,
-    timeline: o.timeline,
-    buyer: o.buyer
-  };
-}
-
-async function initSupabaseData() {
-  try {
-    // 1. ดึงสินค้าจากตาราง products
-    const { data: prodData, error: prodErr } = await db.from('products').select('*').order('id', { ascending: true });
-    if (!prodErr && prodData && prodData.length > 0) {
-      PRODUCTS = prodData.map(p => ({
-        ...p,
-        p: Number(p.p),
-        cost: Number(p.cost || 0),
-        views: Number(p.views || 0),
-        sold: Number(p.sold || 0),
-        lv: Number(p.lv || 0),
-        ok: Number(p.ok ?? 1)
-      }));
-      STATE.dbConnected = true;
-    } else if (!prodErr) {
-      STATE.dbConnected = true;
-    }
-
-    // 2. ดึงคำสั่งซื้อจากตาราง orders (ถ้ายังว่าง ให้บันทึกตัวอย่างเริ่มต้นเข้า DB)
-    const { data: ordData, error: ordErr } = await db.from('orders').select('*');
-    if (!ordErr && ordData) {
-      if (ordData.length > 0) {
-        STATE.orders = ordData.map(mapOrderFromDb);
-      } else {
-        await db.from('orders').insert(DEFAULT_ORDERS.map(mapOrderToDb));
-      }
-    }
-
-    // 3. ดึงแชทจากตาราง chats
-    const { data: chatData, error: chatErr } = await db.from('chats').select('*').order('id', { ascending: true });
-    if (!chatErr && chatData) {
-      if (chatData.length > 0) {
-        STATE.chats = chatData.map(c => ({
-          id: c.id,
-          shop: c.shop,
-          buyer: c.buyer,
-          msgs: Array.isArray(c.msgs) ? c.msgs : []
-        }));
-      } else {
-        const { data: insertedChats } = await db.from('chats').insert(DEFAULT_CHATS.map(c => ({ shop: c.shop, buyer: c.buyer, msgs: c.msgs }))).select();
-        if (insertedChats && insertedChats.length) STATE.chats = insertedChats;
-      }
-    }
-
-    // 4. ดึงรายการใบอนุญาตจากตาราง licenses
-    const { data: licData, error: licErr } = await db.from('licenses').select('*').order('id', { ascending: true });
-    if (!licErr && licData) {
-      const pendingBuyers = licData.filter(l => l.role === 'buyer' && l.status === 'pending');
-      const pendingSups = licData.filter(l => l.role === 'sup' && l.status === 'pending');
-      if (pendingBuyers.length) STATE.qBuyer = pendingBuyers;
-      if (pendingSups.length) STATE.qSup = pendingSups;
-      const myApproved = licData.find(l => l.role === 'buyer' && (l.name || '').includes('คุณ') && l.status === 'approved');
-      const myPending = licData.find(l => l.role === 'buyer' && (l.name || '').includes('คุณ') && l.status === 'pending');
-      if (myApproved) STATE.v = 2;
-      else if (myPending) STATE.v = 1;
-    }
-  } catch (err) {
-    console.warn('Supabase sync error:', err);
-  } finally {
-    STATE.loading = false;
-    render();
-    if (STATE.dbConnected) toast('เชื่อมต่อฐานข้อมูล Supabase สำเร็จ (' + PRODUCTS.length + ' รายการ)');
-  }
-}
-
-function getProd(id) { return PRODUCTS.find(p => p.id === id) || PRODUCTS[0]; }
+function getProd(id) { return PRODUCTS.find(p => p.id === id) || { id, n: '(สินค้านี้ถูกถอดออก)', i: '', s: '', p: 0, c: 'nat', ok: 0, sold: 0, views: 0, cost: 0 }; }
 function toast(msg) {
   const t = $('#toast');
   t.textContent = msg;
@@ -443,14 +308,13 @@ function drawArt(p, h) {
   if (p.img) {
     return '<img src="' + p.img + '" style="width:100%;height:' + height + 'px;object-fit:cover;display:block">';
   }
-  const palette = ['#2e9e6b', '#ff4500', '#b9822b', '#e0523a', '#4b5563', '#7a4fb8', '#0284c7', '#d97706', '#db2777', '#16a34a', '#2563eb', '#4f46e5', '#0d9488'];
-  const c = palette[(p.id || 0) % palette.length];
-  const code = (p.i || 'EXT').replace(/[^a-zA-Z]/g, '').slice(0, 3).toUpperCase() || 'EXT';
+  const c = ART_COLORS[p.id] || '#0A8A70';
+  const code = (p.i || 'EXT').slice(0, 3).toUpperCase();
   return '<svg viewBox="0 0 200 140" width="100%" height="' + height + '" preserveAspectRatio="xMidYMid slice">' +
     '<rect width="200" height="140" fill="' + c + '" opacity="0.1"/>' +
     '<circle cx="165" cy="25" r="45" fill="' + c + '" opacity="0.13"/>' +
     '<path d="M26 118C14 76 44 42 84 38c4 40-22 76-58 80z" fill="' + c + '" opacity="0.55"/>' +
-    '<rect x="116" y="40" width="56" height="14" rx="3" fill="#242624"/>' +
+    '<rect x="116" y="40" width="56" height="14" rx="3" fill="#021325"/>' +
     '<rect x="119" y="54" width="50" height="66" rx="9" fill="#fff" stroke="' + c + '" stroke-width="2.5"/>' +
     '<path d="M119 90q12-8 25 0t25 0v21a8 8 0 0 1-8 8h-34a8 8 0 0 1-8-8z" fill="' + c + '" opacity="0.88"/>' +
     '<rect x="126" y="64" width="36" height="16" rx="2" fill="#fff"/>' +
@@ -459,41 +323,22 @@ function drawArt(p, h) {
 }
 
 // แถบบาร์บนสุดแบบ Shopee (Graphite)
-function renderUtilityBar() {
-  const dbStatus = STATE.dbConnected
-    ? '<span style="color:var(--toxic);font-weight:600">🟢 Supabase Connected</span>'
-    : '<span style="color:#fbbf24">🟡 Local Mode</span>';
-  return '<div class="util-bar"><div class="util-inner">' +
-    '<div class="util-links">' +
-      '<a onclick="STATE.view=\'sup-login\';render()">Seller Centre</a>' +
-      '<span class="div">|</span>' +
-      '<a onclick="STATE.view=\'dev-login\';render()">ระบบแอดมิน / ผู้พัฒนา</a>' +
-      '<span class="div">|</span>' +
-      dbStatus +
-    '</div>' +
-    '<div class="util-links">' +
-      '<a onclick="initSupabaseData()">🔄 ซิงค์ฐานข้อมูล</a>' +
-      '<span class="div">|</span>' +
-      '<a onclick="STATE.view=\'me\';render()">👤 โปรไฟล์ของฉัน (' + (STATE.v === 2 ? 'Verified ✔' : 'ยังไม่ยืนยันใบอนุญาต') + ')</a>' +
-    '</div>' +
-  '</div></div>';
-}
 
 // เฮดเดอร์หลักสไตล์ Shopee (Orange)
 function renderShopeeHeader() {
   const cartCount = STATE.cart.reduce((a, c) => a + c.q, 0);
   return renderUtilityBar() +
     '<div class="main-hdr"><div class="hdr-inner">' +
-      '<div class="brand-logo" onclick="STATE.view=\'shop\';STATE.cat=\'all\';STATE.q=\'\';render()">🧬 BioSource</div>' +
+      '<div class="brand-logo" onclick="STATE.view=\'shop\';STATE.cat=\'all\';STATE.q=\'\';render()">' + LOGO + ' BioSource</div>' +
       '<div class="search-wrap">' +
         '<div class="search-box">' +
-          '<input placeholder="ค้นหาสารสกัดทำครีม ส่งฟรีขั้นต่ำ 0.- หรือพิมพ์ INCI Name..." value="' + STATE.q + '" oninput="STATE.q=this.value;if(STATE.view!==\'shop\')STATE.view=\'shop\';render()">' +
+          '<input placeholder="ค้นหาสารสกัดทำครีม ส่งฟรีขั้นต่ำ 0.- หรือพิมพ์ INCI Name..." id="qs" value="' + esc(STATE.q) + '" oninput="STATE.q=this.value;if(STATE.view!==\'shop\')STATE.view=\'shop\';render();refocusQ()">' +
           '<button onclick="STATE.view=\'shop\';render()">🔍</button>' +
         '</div>' +
         '<div class="search-tags">' +
           '<span onclick="STATE.q=\'ไนอะซินาไมด์\';STATE.view=\'shop\';render()">ไนอะซินาไมด์</span>' +
           '<span onclick="STATE.q=\'บัวบก\';STATE.view=\'shop\';render()">สารสกัดบัวบก</span>' +
-          '<span onclick="STATE.q=\'สูตรต้นแบบ\';STATE.view=\'shop\';render()">สูตรต้นแบบ (CSV)</span>' +
+          '<span onclick="STATE.q=\'ลดสิว\';STATE.view=\'shop\';render()">เซรั่มลดสิว</span>' +
           '<span onclick="STATE.q=\'ฝ้า\';STATE.view=\'shop\';render()">ลดฝ้าจุดด่างดำ</span>' +
           '<span onclick="STATE.q=\'เปปไทด์\';STATE.view=\'shop\';render()">เปปไทด์</span>' +
           '<span onclick="STATE.q=\'ไฮยา\';STATE.view=\'shop\';render()">ไฮยาลูรอน</span>' +
@@ -510,18 +355,18 @@ function renderShopeeHeader() {
 // 1. หน้าช้อปปิ้งหลัก
 function renderShopHome() {
   const q = STATE.q.toLowerCase();
-  let list = PRODUCTS.filter(p => p.ok && (STATE.cat === 'all' || p.c === STATE.cat) && ((p.n || '') + (p.i || '') + (p.k || '')).toLowerCase().includes(q));
+  let list = PRODUCTS.filter(p => p.ok && (STATE.cat === 'all' || p.c === STATE.cat) && (p.n + p.i + p.k).toLowerCase().includes(q));
   if (STATE.hu) list = list.filter(p => p.lv);
   if (STATE.so === 'a') list.sort((a, b) => a.p - b.p);
   if (STATE.so === 'd') list.sort((a, b) => b.p - a.p);
 
   const quickIcons = [
-    { ic: '🚚', t: 'ส่งฟรีทั่วไทย', act: 'toast("เก็บโค้ดส่งฟรีสำหรับสั่ง Sample ครบ 3 ชิ้นแล้ว!")' },
+    { ic: '🚚', t: 'ส่งฟรีทั่วไทย', act: 'toast("สารสกัดขนาดทดลองทุกรายการส่งฟรี ไม่มีขั้นต่ำ")' },
     { ic: '🧪', t: 'Sample 50g', act: 'document.getElementById("prod-sec").scrollIntoView({behavior:"smooth"})' },
     { ic: '🔬', t: 'งานวิจัยคลินิก', act: 'STATE.hu=true;render()' },
     { ic: '📜', t: 'ยืนยันใบเซอร์', act: 'STATE.view="me";render()' },
     { ic: '💬', t: 'แชทขอราคาส่ง', act: 'openChatList("buyer")' },
-    { ic: '🏪', t: 'ร้านค้าทางการ', act: 'openStorefront("Herbaria Lab")' }
+    { ic: '🏪', t: 'ร้านค้าทั้งหมด', act: 'openFirstShop()' }
   ];
 
   let quickHtml = quickIcons.map(x => '<div class="q-item" onclick=\'' + x.act + '\'><div class="q-ic">' + x.ic + '</div><span>' + x.t + '</span></div>').join('');
@@ -531,9 +376,7 @@ function renderShopHome() {
     return '<div class="' + cls + '" onclick="STATE.cat=\'' + c[0] + '\';render()"><i>' + c[1] + '</i><div style="font-size:13px">' + c[2] + '</div></div>';
   }).join('');
 
-  let prodsHtml = STATE.loading
-    ? '<p class="sm" style="padding:20px">⏳ กำลังโหลดรายการสารสกัดจากฐานข้อมูล Supabase...</p>'
-    : list.map(p => renderProductCardHtml(p)).join('');
+  let prodsHtml = STATE.err ? '<p style="padding:20px;color:#b91c1c">⚠️ ' + STATE.err + '</p>' : STATE.loading ? '<p class="sm" style="padding:20px">⏳ กำลังโหลดสินค้า...</p>' : (list.map(p => renderProductCardHtml(p)).join('') || '<p class="sm" style="padding:20px">ยังไม่มีสินค้าที่ตรงกับเงื่อนไข</p>');
 
   return renderShopeeHeader() +
     '<main>' +
@@ -541,7 +384,7 @@ function renderShopHome() {
         '<div class="hero-big">' +
           '<span style="background:var(--toxic);color:var(--graphite);font-weight:700;font-size:12px;padding:3px 10px;border-radius:4px;width:fit-content;margin-bottom:8px">⚡ แคมเปญสำหรับนักพัฒนาสูตร & เจ้าของแบรนด์</span>' +
           '<h2 style="margin:0 0 6px;font-size:28px;line-height:1.2">ซื้อสารสกัดขนาดทดลอง<br>ส่งฟรีขั้นต่ำ 0.- ทุกร้าน!</h2>' +
-          '<div style="font-size:14px;opacity:0.95;margin-bottom:14px">รวมสารสกัดเกรดเวชสำอางกว่า ' + PRODUCTS.length + ' รายการจากฐานข้อมูลจริง การันตีมีใบเซอร์ COA ครบ</div>' +
+          '<div style="font-size:14px;opacity:0.95;margin-bottom:14px">รวมสารสกัดเกรดเวชสำอางจากซัพพลายเออร์หลายร้าน ตอนนี้มี ' + PRODUCTS.filter(p => p.ok).length + ' รายการ ผู้ขายแนบ COA/MSDS และทีมงานตรวจก่อนเปิดขาย</div>' +
           '<div><button class="btn lime" onclick="document.getElementById(\'prod-sec\').scrollIntoView({behavior:\'smooth\'})">ช้อปเลยตอนนี้ ➔</button></div>' +
         '</div>' +
         '<div class="hero-right">' +
@@ -549,9 +392,9 @@ function renderShopHome() {
             '<div style="font-weight:700;font-size:17px">🎯 ดีลด่วน! สารสกัดลดสิว-ฝ้า</div>' +
             '<div class="sm" style="color:var(--graphite)">ขนาด 50g - 500g พร้อมขึ้นสูตรในห้องแล็บ</div>' +
           '</div>' +
-          '<div class="hero-small" style="background:var(--graphite);color:#fff;border:1px solid rgba(194,255,1,0.3)">' +
+          '<div class="hero-small" style="background:var(--graphite);color:#fff;border:1px solid rgba(47,250,202,0.3)">' +
             '<div style="font-weight:700;font-size:17px;color:var(--toxic)">🔒 สั่งล็อตใหญ่ ทักแชทขอราคาส่ง</div>' +
-            '<div class="sm" style="color:#d4d6d4">ดีลตรงแบบส่วนตัว ไม่เปิดราคาหน้าเว็บ ป้องกันตัดราคา</div>' +
+            '<div class="sm" style="color:#d4d6d4">ทักแชทเพื่อเจรจาราคาตามปริมาณและขอใบเสนอราคา</div>' +
           '</div>' +
         '</div>' +
       '</div>' +
@@ -583,13 +426,12 @@ function renderShopHome() {
 
 function renderProductCardHtml(p) {
   const lvTag = p.lv ? '<span class="tg l">ผลทดสอบในมนุษย์</span>' : '<span class="tg">ในหลอดทดลอง</span>';
-  const csvTag = (p.n || '').includes('สูตรต้นแบบ') ? '<span class="tg v">CSV Dataset</span>' : '';
   return '<div class="card" onclick="openProd(' + p.id + ')">' +
     '<div class="im">' + drawArt(p) +
-    '<span class="tg v" style="position:absolute;top:6px;left:6px">✔ COA</span>' +
+    (p.seller_id ? '<span class="tg v" style="position:absolute;top:6px;left:6px">✔ COA</span>' : '<span class="tg" style="position:absolute;top:6px;left:6px">ตัวอย่าง</span>') +
     '<span class="tg l" style="position:absolute;bottom:6px;right:6px">ส่งฟรี</span></div>' +
-    '<div class="bd"><h4>' + p.n + '</h4><div class="sm" style="margin-bottom:4px">' + (p.i || '-') + '</div>' +
-    '<div>' + lvTag + csvTag + '</div>' +
+    '<div class="bd"><h4>' + p.n + '</h4><div class="sm" style="margin-bottom:4px">' + p.i + '</div>' +
+    '<div>' + lvTag + '</div>' +
     '<div class="pr">' + fmt(p.p) + ' <span class="sm" style="font-weight:400">/ 50g</span></div>' +
     '<div class="row" style="justify-content:space-between;margin:4px 0 0;font-size:11px;color:var(--mut)">' +
     '<span class="shop-link" onclick="event.stopPropagation();openStorefront(\'' + p.s + '\')">🏪 ' + p.s + ' ></span><span>ขายแล้ว ' + p.sold + '</span></div></div></div>';
@@ -604,44 +446,26 @@ function openStorefront(shopName) {
   render();
 }
 
-function renderStorefrontPage() {
-  const sName = STATE.activeShop;
-  const info = SHOP_PROFILES[sName] || { code: 'SP', rating: '4.8', followers: '5.2k', bio: 'ผู้จัดจำหน่ายสารสกัดเกรดเวชสำอางพร้อมใบรับรอง COA', followed: false, posts: [] };
-  let shopProds = PRODUCTS.filter(p => p.s === sName && p.ok);
+function openFirstShop() { if (!SHOPS.length) return toast('ยังไม่มีร้านค้า'); openStorefront(SHOPS[0]); }
 
-  if (STATE.shopSort === 'latest') shopProds = [...shopProds].reverse();
+function renderStorefrontPage() {
+  const sName = STATE.activeShop || '';
+  const info = SHOP_PROFILES[sName] || { code: 'SP', bio: '' };
+  let shopProds = PRODUCTS.filter(p => p.s === sName && p.ok);
+  if (STATE.shopSort === 'latest') shopProds = [...shopProds].sort((a, b) => b.id - a.id);
   else if (STATE.shopSort === 'bestseller') shopProds = [...shopProds].sort((a, b) => b.sold - a.sold);
   else if (STATE.shopSort === 'price-asc') shopProds = [...shopProds].sort((a, b) => a.p - b.p);
+  else shopProds = [...shopProds].sort((a, b) => b.views - a.views);
 
+  const sortBtn = (k, label) => '<span class="fb-sort-item ' + (STATE.shopSort === k ? 'on' : '') + '" onclick="STATE.shopSort=\'' + k + '\';render()">' + label + '</span>';
   let tabBody = '';
-  if (STATE.shopTab === 'feed') {
-    let postsHtml = info.posts.map(pt =>
-      '<div class="panel" style="margin-bottom:10px">' +
-        '<div class="row" style="margin:0 0 8px"><b>🏭 ' + sName + '</b> <span class="tg v">✔ ร้านค้าทางการ</span><span class="sm">· ' + pt.time + '</span></div>' +
-        '<div style="font-size:14px;line-height:1.55">' + pt.text + '</div>' +
-        '<div class="row" style="margin-top:10px;border-top:1px solid var(--bd);padding-top:8px">' +
-          '<button class="btn o" style="padding:4px 12px;font-size:12px" onclick="toast(\'ถูกใจโพสต์แล้ว\')">👍 ถูกใจ</button>' +
-          '<button class="btn o" style="padding:4px 12px;font-size:12px" onclick="startChatWithShop(\'' + sName + '\')">💬 สอบถามในแชท</button>' +
-        '</div>' +
-      '</div>'
-    ).join('');
-    tabBody = '<div style="padding:14px">' +
-      '<div class="panel" style="background:#fafaf8"><b>เกี่ยวกับเพจร้านค้า</b><p class="sm" style="margin:4px 0 0">' + info.bio + '</p></div>' +
-      postsHtml +
-    '</div>';
-  } else if (STATE.shopTab === 'products') {
-    let prodsHtml = shopProds.map(p => renderProductCardHtml(p)).join('');
-    tabBody = '<div class="fb-sort-bar">' +
-      '<span class="fb-sort-item ' + (STATE.shopSort === 'popular' ? 'on' : '') + '" onclick="STATE.shopSort=\'popular\';render()">ยอดนิยม</span>' +
-      '<span class="fb-sort-item ' + (STATE.shopSort === 'latest' ? 'on' : '') + '" onclick="STATE.shopSort=\'latest\';render()">ล่าสุด 🔴</span>' +
-      '<span class="fb-sort-item ' + (STATE.shopSort === 'bestseller' ? 'on' : '') + '" onclick="STATE.shopSort=\'bestseller\';render()">สินค้าขายดี</span>' +
-      '<span class="fb-sort-item ' + (STATE.shopSort === 'price-asc' ? 'on' : '') + '" onclick="STATE.shopSort=\'price-asc\';render()">ราคา ↕</span>' +
-    '</div>' +
-    '<div style="padding:14px"><div class="prod-grid">' + prodsHtml + '</div></div>';
+  if (STATE.shopTab === 'products') {
+    tabBody = '<div class="fb-sort-bar">' + sortBtn('popular', 'ยอดนิยม') + sortBtn('latest', 'ล่าสุด') + sortBtn('bestseller', 'สินค้าขายดี') + sortBtn('price-asc', 'ราคาต่ำ → สูง') + '</div>' +
+      '<div style="padding:14px"><div class="prod-grid">' + (shopProds.map(p => renderProductCardHtml(p)).join('') || '<p class="sm">ร้านนี้ยังไม่มีสินค้าที่เปิดขาย</p>') + '</div></div>';
   } else {
     tabBody = '<div style="padding:16px">' +
-      '<div class="panel" onclick="STATE.shopTab=\'products\';render()" style="cursor:pointer;display:flex;justify-content:space-between"><b>🧪 สารสกัดขนาดทดลอง (Sample Kit 50g - 500g)</b><span>' + shopProds.length + ' รายการ ></span></div>' +
-      '<div class="panel" onclick="startChatWithShop(\'' + sName + '\')" style="cursor:pointer;display:flex;justify-content:space-between"><b>📦 สั่งผลิตล็อตใหญ่ (Bulk 5kg - 25kg ราคาส่ง)</b><span>ทักแชทขอราคา ></span></div>' +
+      '<div class="panel" onclick="STATE.shopTab=\'products\';render()" style="cursor:pointer;display:flex;justify-content:space-between"><b>🧪 สารสกัดขนาดทดลอง (50g - 500g)</b><span>' + shopProds.length + ' รายการ ></span></div>' +
+      '<div class="panel" onclick="startChatWithShop(\'' + sName + '\')" style="cursor:pointer;display:flex;justify-content:space-between"><b>📦 สั่งล็อตใหญ่ (Bulk) ขอราคาส่ง</b><span>ทักแชทขอราคา ></span></div>' +
     '</div>';
   }
 
@@ -650,35 +474,26 @@ function renderStorefrontPage() {
       '<div style="margin-bottom:10px"><button class="btn o" style="padding:5px 12px;font-size:13px" onclick="STATE.view=\'shop\';render()">← กลับหน้าหลัก</button></div>' +
       '<div class="fb-shop-wrap">' +
         '<div class="fb-cover">' +
-          '<div class="fb-cover-badge">✔ Official Lab Supplier · ใบอนุญาตนำเข้าและจำหน่ายถูกต้อง</div>' +
-          '<div style="font-size:13px;opacity:0.95">🧬 คลังสารสกัดเกรดเวชสำอางและสกินแคร์มาตรฐานสากล</div>' +
+          '<div class="fb-cover-badge">🏪 ร้านค้าบน BioSource</div>' +
+          '<div style="font-size:13px;opacity:0.95">🧬 ' + (info.bio || 'ร้านค้าสารสกัดเกรดเวชสำอางและสกินแคร์') + '</div>' +
         '</div>' +
         '<div class="fb-profile-bar">' +
           '<div class="fb-avatar-box">' +
-            '<div class="fb-avatar">' + info.code + '<span class="fb-official-tag">ร้านค้าทางการ</span></div>' +
+            '<div class="fb-avatar">' + info.code + '</div>' +
             '<div style="padding-bottom:4px">' +
-              '<h2 style="margin:0;font-size:20px;display:flex;align-items:center;gap:6px">' + sName + ' <span style="color:var(--orange);font-size:16px">✔</span></h2>' +
-              '<div class="sm" style="margin-top:2px">⭐ <b>' + info.rating + '</b> &nbsp;|&nbsp; <b>' + info.followers + '</b> ผู้ติดตาม &nbsp;|&nbsp; สินค้า ' + shopProds.length + ' รายการ</div>' +
+              '<h2 style="margin:0;font-size:20px">' + sName + '</h2>' +
+              '<div class="sm" style="margin-top:2px">สินค้า <b>' + shopProds.length + '</b> รายการ</div>' +
             '</div>' +
           '</div>' +
-          '<div class="fb-shop-actions">' +
-            '<button class="btn ' + (info.followed ? 'o' : '') + '" onclick="toggleFollowShop(\'' + sName + '\')">' + (info.followed ? '✔ กำลังติดตาม' : '+ ติดตาม') + '</button>' +
-            '<button class="btn o" onclick="startChatWithShop(\'' + sName + '\')">💬 พูดคุย</button>' +
-          '</div>' +
+          '<div class="fb-shop-actions"><button class="btn o" onclick="startChatWithShop(\'' + sName + '\')">💬 พูดคุย</button></div>' +
         '</div>' +
         '<div class="fb-tabs">' +
-          '<div class="fb-tab ' + (STATE.shopTab === 'feed' ? 'on' : '') + '" onclick="STATE.shopTab=\'feed\';render()">ร้านค้า (ฟีดเพจ)</div>' +
           '<div class="fb-tab ' + (STATE.shopTab === 'products' ? 'on' : '') + '" onclick="STATE.shopTab=\'products\';render()">รายการสินค้า (' + shopProds.length + ')</div>' +
-          '<div class="fb-tab ' + (STATE.shopTab === 'cats' ? 'on' : '') + '" onclick="STATE.shopTab=\'cats\';render()">หมวดหมู่</div>' +
+          '<div class="fb-tab ' + (STATE.shopTab !== 'products' ? 'on' : '') + '" onclick="STATE.shopTab=\'bulk\';render()">สั่งล็อตใหญ่</div>' +
         '</div>' +
         tabBody +
       '</div>' +
     '</main>';
-}
-function toggleFollowShop(sName) {
-  SHOP_PROFILES[sName].followed = !SHOP_PROFILES[sName].followed;
-  render();
-  toast(SHOP_PROFILES[sName].followed ? 'ติดตามร้าน ' + sName + ' แล้ว' : 'เลิกติดตามร้านแล้ว');
 }
 
 // 2. หน้าโปรไฟล์ "ฉัน" (Me Page)
@@ -699,8 +514,8 @@ function renderMePage() {
           '<div class="me-profile">' +
             '<div class="me-avatar">R&D</div>' +
             '<div>' +
-              '<div style="font-size:19px;font-weight:700;display:flex;align-items:center;gap:8px;flex-wrap:wrap">cosmetic_lab_th ' + licBadge + '</div>' +
-              '<div style="font-size:12.5px;opacity:0.9;margin-top:3px">กำลังติดตาม 12 ร้านค้า &nbsp;|&nbsp; สั่งซื้อสำเร็จ ' + STATE.orders.length + ' รายการ</div>' +
+              '<div style="font-size:19px;font-weight:700;display:flex;align-items:center;gap:8px;flex-wrap:wrap">' + (STATE.me ? STATE.me.name : '') + ' ' + licBadge + '</div>' +
+              '<div style="font-size:12.5px;opacity:0.9;margin-top:3px">สั่งซื้อแล้ว ' + STATE.orders.length + ' รายการ</div>' +
             '</div>' +
           '</div>' +
           '<div style="display:flex;gap:8px">' +
@@ -723,32 +538,12 @@ function renderMePage() {
           '<div class="me-icon-btn" onclick="openOrdersModal(\'torate\')"><i>⭐</i><span>ให้คะแนน</span>' + (cTorate ? '<span class="me-cnt">' + cTorate + '</span>' : '') + '</div>' +
         '</div>' +
         '<div class="me-list-row" onclick="openChatList(\'buyer\')"><span>💬 กล่องข้อความแชทกับซัพพลายเออร์ (ขอราคาส่งล็อตใหญ่)</span><span class="sm">' + STATE.chats.length + ' แชท ></span></div>' +
-        '<div class="me-list-row" onclick="toast(\'ดาวน์โหลดเอกสาร COA และ MSDS ทั้งหมดแล้ว\')"><span>📄 คลังเอกสาร COA / MSDS ที่เคยสั่งซื้อ</span><span class="sm">ดาวน์โหลด ></span></div>' +
+        '<div class="me-list-row" onclick="openUserSettings()"><span>📍 ที่อยู่จัดส่งและข้อมูลบัญชี</span><span class="sm">' + (STATE.me && STATE.me.address ? 'กรอกแล้ว' : 'ยังไม่ได้กรอก') + ' ></span></div>' +
       '</div>' +
 
-      '<div class="me-card">' +
-        '<div class="me-card-hdr"><span>My Wallet & สิทธิประโยชน์</span></div>' +
-        '<div class="me-grid-dynamic">' +
-          '<div class="me-icon-btn" onclick="toast(\'ยอดเงินใน Wallet: ฿0.00\')"><i>👛</i><span>BioPay</span><span style="color:var(--orange);font-weight:600">฿0.00</span></div>' +
-          '<div class="me-icon-btn" onclick="toast(\'คุณมี 120 R&D Coins\')"><i>🪙</i><span>R&D Coins</span><span style="color:var(--mut)">120 เหรียญ</span></div>' +
-          '<div class="me-icon-btn" onclick="toast(\'มีโค้ดส่งฟรี 3 โค้ด\')"><i>🎟️</i><span>โค้ดส่วนลด</span><span style="color:var(--orange)">3 โค้ด</span></div>' +
-        '</div>' +
-      '</div>' +
-    '</div></main>';
+      '</div></main>';
 }
 
-function openUserSettings() {
-  openModal('<h3>⚙️ ตั้งค่าบัญชีผู้ใช้</h3>' +
-    '<div class="panel">' +
-      '<div class="row"><label style="width:100%">ชื่อบัญชี / ห้องแล็บ<br><input style="width:100%;margin-top:4px" value="cosmetic_lab_th"></label></div>' +
-      '<div class="row"><label style="width:100%">ที่อยู่จัดส่งสารสกัด (สำหรับส่ง Sample Kit)<br><input style="width:100%;margin-top:4px" value="99/12 นิคมอุตสาหกรรมลาดกระบัง กรุงเทพฯ 10520"></label></div>' +
-      '<div class="row"><label style="width:100%">เบอร์โทรศัพท์ติดต่อ<br><input style="width:100%;margin-top:4px" value="089-123-4567"></label></div>' +
-    '</div>' +
-    '<div class="row" style="justify-content:space-between">' +
-      '<button class="btn" onclick="closeModal();toast(\'บันทึกการตั้งค่าเรียบร้อย\')">บันทึกข้อมูล</button>' +
-      '<button class="btn w" onclick="closeModal();STATE.view=\'shop\';render();toast(\'ออกจากระบบเรียบร้อย\')">ออกจากระบบ</button>' +
-    '</div>');
-}
 
 // หน้าต่างรายการคำสั่งซื้อสไตล์ Shopee
 function openOrdersModal(filter) {
@@ -772,13 +567,13 @@ function openOrdersModal(filter) {
     list.forEach(o => {
       const prod = getProd(o.pid);
       let actionBtn = '';
-      if (o.status === 'topay') actionBtn = '<button class="btn" style="padding:5px 12px;font-size:12.5px" onclick="openPromptPayQR(\'' + o.id + '\')">📱 สแกน QR PromptPay</button>';
+      if (o.status === 'topay') actionBtn = '<button class="btn" style="padding:5px 12px;font-size:12.5px" onclick="openPromptPayQR(\'' + o.id + '\')">💳 ชำระเงิน</button> <button class="btn o" style="padding:5px 12px;font-size:12.5px" onclick="cancelOrder(\'' + o.id + '\')">ยกเลิก</button>';
       else if (o.status === 'toreceive') actionBtn = '<button class="btn w" style="padding:5px 12px;font-size:12.5px" onclick="confirmReceive(\'' + o.id + '\')">ได้รับสินค้าแล้ว</button>';
-      else if (o.status === 'torate') actionBtn = '<button class="btn o" style="padding:5px 12px;font-size:12.5px" onclick="toast(\'ขอบคุณสำหรับการให้คะแนน 5 ดาว!\')">ให้คะแนน</button>';
+      else if (o.status === 'torate') actionBtn = '<button class="btn o" style="padding:5px 12px;font-size:12.5px" onclick="toast(\'ระบบให้คะแนนจะเปิดใช้เร็ว ๆ นี้\')">ให้คะแนน</button>';
 
       cardsHtml += '<div class="shp-order-card">' +
         '<div style="display:flex;justify-content:space-between;align-items:center">' +
-          '<div style="display:flex;align-items:center;gap:6px"><span class="tg tc">TopChoice</span><b style="cursor:pointer" onclick="closeModal();openStorefront(\'' + o.shop + '\')">' + o.shop + ' ></b></div>' +
+          '<div style="display:flex;align-items:center;gap:6px"><span>🏪</span><b style="cursor:pointer" onclick="closeModal();openStorefront(\'' + o.shop + '\')">' + o.shop + ' ></b></div>' +
           '<span style="font-size:13px;font-weight:600;color:var(--orange)">' + o.statusLabel + '</span>' +
         '</div>' +
         '<div class="shp-ship-box" onclick="openTrackingModal(\'' + o.id + '\')">' +
@@ -834,14 +629,10 @@ function openTrackingModal(orderId) {
       '<span class="sm">รหัสคำสั่งซื้อ: ' + o.id + '</span>' +
     '</div>' +
     '<div style="font-size:16px;font-weight:600">วันที่จัดส่งถึงโดยประมาณ: <span style="color:var(--orange)">' + o.estDate + '</span></div>' +
-    '<div class="trk-guarantee">' +
-      '<span>⏱️</span>' +
-      '<div>การรับประกันการจัดส่งตรงเวลาช่วยให้มั่นใจได้ว่าการขนส่งสารสกัดควบคุมอุณหภูมิจะดำเนินการตามกำหนด รับคูปองส่วนลดทันทีหากได้รับสินค้าล่าช้า</div>' +
-    '</div>' +
     '<div class="trk-carrier">' +
       '<div>' +
         '<div style="font-weight:600;display:flex;align-items:center;gap:6px"><span class="tg w" style="margin:0">EXPRESS</span> ' + o.carrier + '</div>' +
-        '<div style="margin-top:4px;font-size:13.5px">' + o.tracking + ' <span style="cursor:pointer;color:var(--orange);font-size:12px" onclick="toast(\'คัดลอกเลขพัสดุ ' + o.tracking + ' แล้ว\')">📋 คัดลอก</span></div>' +
+        '<div style="margin-top:4px;font-size:13.5px">' + o.tracking + ' <span style="cursor:pointer;color:var(--orange);font-size:12px" data-t="' + o.tracking + '" onclick="copyTrk(this)">📋 คัดลอก</span></div>' +
       '</div>' +
       '<button class="btn o" style="padding:4px 12px;font-size:12.5px" onclick="startChatWithShop(\'' + o.shop + '\')">ติดต่อ</button>' +
     '</div>' +
@@ -849,97 +640,49 @@ function openTrackingModal(orderId) {
   );
 }
 
-// QR PromptPay สำหรับชำระเงิน
-function openPromptPayQR(orderId) {
-  const o = STATE.orders.find(x => x.id === orderId);
-  const qrSvg = '<svg viewBox="0 0 140 140" width="180" height="180" style="border:2px solid #242624;border-radius:10px;padding:8px;background:#fff">' +
-    '<rect x="10" y="10" width="35" height="35" fill="none" stroke="#242624" stroke-width="6"/><rect x="20" y="20" width="15" height="15" fill="#242624"/>' +
-    '<rect x="95" y="10" width="35" height="35" fill="none" stroke="#242624" stroke-width="6"/><rect x="105" y="20" width="15" height="15" fill="#242624"/>' +
-    '<rect x="10" y="95" width="35" height="35" fill="none" stroke="#242624" stroke-width="6"/><rect x="20" y="105" width="15" height="15" fill="#242624"/>' +
-    '<rect x="58" y="15" width="10" height="10" fill="#242624"/><rect x="74" y="25" width="10" height="20" fill="#242624"/>' +
-    '<rect x="15" y="58" width="25" height="10" fill="#242624"/><rect x="55" y="55" width="30" height="30" fill="#ff4500" rx="4"/>' +
-    '<text x="70" y="74" font-size="10" font-weight="700" text-anchor="middle" fill="#fff" font-family="sans-serif">THQR</text>' +
-    '<rect x="95" y="60" width="30" height="10" fill="#242624"/><rect x="60" y="98" width="15" height="30" fill="#242624"/>' +
-    '<rect x="85" y="95" width="40" height="12" fill="#242624"/><rect x="95" y="115" width="25" height="15" fill="#242624"/>' +
-    '</svg>';
-
-  openModal('<div style="text-align:center">' +
-    '<div style="background:var(--graphite);color:var(--toxic);padding:10px;border-radius:8px;font-weight:700;margin-bottom:12px">🇹🇭 Thai QR Payment · พร้อมเพย์ (PromptPay)</div>' +
-    qrSvg +
-    '<div style="margin:10px 0"><div class="sm">คำสั่งซื้อ: ' + o.id + ' (' + o.shop + ')</div>' +
-    '<div style="font-size:24px;font-weight:700;color:var(--orange)">' + fmt(o.total) + '</div>' +
-    '<div class="sm">ชื่อบัญชี: บจก. ไบโอซอร์ส เอสโครว์ (BioSource Escrow)</div></div>' +
-    '<div class="row" style="justify-content:center;margin-top:14px">' +
-      '<button class="btn" style="padding:10px 24px" onclick="payOrder(\'' + o.id + '\')">✔ ยืนยันการโอนเงินเรียบร้อย</button>' +
-      '<button class="btn o" onclick="openOrdersModal(\'topay\')">ย้อนกลับ</button>' +
-    '</div>' +
-  '</div>');
-}
-
-async function payOrder(id) {
-  const o = STATE.orders.find(x => x.id === id);
-  o.status = 'toship';
-  o.statusLabel = 'ที่ต้องจัดส่ง';
-  o.shipTime = 'เมื่อสักครู่';
-  o.shipShort = 'ผู้ส่งกำลังเตรียมพัสดุ';
-  o.shipDesc = 'ชำระเงินผ่าน QR PromptPay แล้ว ร้านค้ากำลังแพ็กสินค้า';
-  o.timeline.unshift({ time: 'เมื่อสักครู่', title: 'ชำระเงินสำเร็จ (QR PromptPay)', desc: 'ร้านค้าได้รับยอดเงินและกำลังจัดเตรียมสารสกัดพร้อม COA', active: true });
-  closeModal(); render(); toast('ชำระเงินผ่าน QR PromptPay และบันทึกลง Supabase แล้ว!');
-  await db.from('orders').update(mapOrderToDb(o)).eq('id', o.id);
-}
-
-async function confirmReceive(id) {
-  const o = STATE.orders.find(x => x.id === id);
-  o.status = 'torate';
-  o.statusLabel = 'จัดส่งสำเร็จ';
-  o.shipTime = 'เมื่อสักครู่';
-  o.shipShort = 'จัดส่งสำเร็จแล้ว';
-  o.shipDesc = 'ผู้ซื้อกดยืนยันรับสินค้าเรียบร้อยแล้ว';
-  o.timeline.unshift({ time: 'เมื่อสักครู่', title: 'จัดส่งสำเร็จแล้ว', desc: 'ผู้รับตรวจสอบสารสกัดและใบเซอร์ COA เรียบร้อย', active: true });
-  closeModal(); render(); toast('ยืนยันรับสินค้าเรียบร้อย');
-  await db.from('orders').update(mapOrderToDb(o)).eq('id', o.id);
-}
-
 function openUploadLic() {
+  if (!STATE.me) return needLogin();
+  if (STATE.me.role !== 'buyer') return toast('เฉพาะบัญชีผู้ซื้อ');
   let opts = Object.entries(BUYER_TYPES).map(([k, v]) => '<option value="' + k + '">' + v + '</option>').join('');
   openModal('<h3>📜 ยืนยันใบอนุญาตผลิตสกินแคร์/เวชสำอาง</h3>' +
     '<p class="sm">ระบบคัดกรองเฉพาะผู้ที่มีใบอนุญาตถูกต้อง เพื่อป้องกันการนำสารสกัดไปผลิตสินค้าไม่ได้มาตรฐาน</p>' +
     '<div class="row"><label style="width:100%">ประเภทบัญชีผู้ซื้อ<br><select id="vt" style="width:100%;margin-top:4px">' + opts + '</select></label></div>' +
-    '<div class="row"><label style="width:100%">แนบไฟล์เอกสาร (ใบอนุญาต อย. / GMP / ใบประกอบวิชาชีพ)<br><input type="file" style="width:100%;margin-top:4px"></label></div>' +
+    '<div class="row"><label style="width:100%">แนบไฟล์เอกสาร (ใบอนุญาต อย. / GMP / ใบประกอบวิชาชีพ)<br><input id="lf" type="file" accept=".pdf,image/jpeg,image/png,image/webp" style="width:100%;margin-top:4px"></label></div>' +
     '<div class="row" style="margin-top:14px"><button class="btn" onclick="submitLic()">ส่งเอกสารตรวจสอบ</button><button class="btn o" onclick="closeModal()">ยกเลิก</button></div>');
-}
-
-async function submitLic() {
-  STATE.vt = $('#vt').value; STATE.v = 1;
-  const newLic = { role: 'buyer', name: 'cosmetic_lab_th (คุณ)', doc: 'ใบอนุญาต ' + BUYER_TYPES[STATE.vt] + ' (อัปโหลดใหม่)', type: BUYER_TYPES[STATE.vt], status: 'pending' };
-  const { data } = await db.from('licenses').insert([newLic]).select();
-  const inserted = (data && data[0]) ? data[0] : { id: ++STATE.rid, ...newLic };
-  STATE.qBuyer.push(inserted);
-  closeModal(); render(); toast('ส่งเอกสารลงฐานข้อมูลแล้ว! กดเข้า "ระบบแอดมิน" แถบบนสุดเพื่ออนุมัติได้');
 }
 
 function openProd(id) {
   const p = getProd(id);
+  if (p.ok && !STATE.viewed.has(id)) { STATE.viewed.add(id); db.rpc('track_view', { p_id: id }).then(() => {}, () => {}); }
   const lvTag = p.lv ? '<span class="tg l">งานวิจัยระดับคลินิก (ในมนุษย์)</span>' : '<span class="tg">ผลทดสอบในหลอดทดลอง</span>';
+  const docTag = p.seller_id ? '<span class="tg v">✔ ผู้ขายแนบ COA/MSDS</span>' : '<span class="tg">สินค้าตัวอย่าง</span>';
+  const key = (p.i || '').trim().toLowerCase();
+  const others = key && key !== '-' ? PRODUCTS.filter(x => x.ok && x.id !== id && (x.i || '').trim().toLowerCase() === key).sort((a, b) => a.p - b.p) : [];
+  const rows = others.map(x => '<tr><td>' + x.s + '</td><td><b>' + fmt(x.p) + '</b> / 50g</td><td><button class="btn o" style="padding:2px 10px" onclick="openProd(' + x.id + ')">ดู</button></td></tr>').join('');
   openModal('<div>' + drawArt(p) + '</div>' +
-    '<div style="margin-top:10px"><span class="tg v">✔ ร้านค้าผ่านการรับรอง</span> ' + lvTag +
-    '<h3 style="margin:6px 0 2px">' + p.n + '</h3><div class="sm">INCI Name: ' + (p.i || '-') + ' · ร้านค้า: <b style="color:var(--orange);cursor:pointer;text-decoration:underline" onclick="closeModal();openStorefront(\'' + p.s + '\')">' + p.s + ' (เข้าชมหน้าร้าน >)</b></div></div>' +
+    '<div style="margin-top:10px">' + docTag + ' ' + lvTag +
+    '<h3 style="margin:6px 0 2px">' + p.n + '</h3><div class="sm">INCI Name: ' + p.i + ' · ร้านค้า: <b style="color:var(--orange);cursor:pointer;text-decoration:underline" onclick="closeModal();openStorefront(\'' + p.s + '\')">' + p.s + ' (เข้าชมหน้าร้าน >)</b></div></div>' +
     '<div class="panel" style="background:#fafafa"><div class="row" style="justify-content:space-between;margin:0">' +
     '<div><span class="sm">ราคาขนาดทดลอง</span><div class="pr" id="pp">' + fmt(p.p) + '</div></div>' +
     '<div><label class="sm">เลือกขนาดทดลอง:<br><select id="sz" onchange="$(\'#pp\').textContent=fmt(' + p.p + '*this.value/50)">' +
     '<option value="50">50 กรัม (Sample)</option><option value="100">100 กรัม</option><option value="250">250 กรัม</option><option value="500">500 กรัม</option>' +
     '</select></label></div></div></div>' +
     '<div class="row">' +
-    '<button class="btn o" onclick="toast(\'เปิดดูเอกสาร COA_' + p.id + '.pdf\')">📄 ดูใบเซอร์ COA</button>' +
-    '<button class="btn o" onclick="toast(\'เปิดดูเอกสาร MSDS_' + p.id + '.pdf\')">📄 ดูเอกสาร MSDS</button>' +
+    '<button class="btn o" onclick="openDoc(' + p.id + ',\'COA\')">📄 ดูใบเซอร์ COA</button>' +
+    '<button class="btn o" onclick="openDoc(' + p.id + ',\'MSDS\')">📄 ดูเอกสาร MSDS</button>' +
     '<button class="btn o" onclick="startChatWithShop(\'' + p.s + '\')">💬 แชทเลย (ขอราคาส่ง)</button>' +
     '</div>' +
     '<div class="row" style="margin-top:12px">' +
     '<button class="btn w" style="flex:1;padding:12px" onclick="addToCart(' + p.id + ', false)">🛒 เพิ่มลงตะกร้า</button>' +
     '<button class="btn" style="flex:1;padding:12px" onclick="addToCart(' + p.id + ', true)">⚡ ซื้อสินค้า</button>' +
-    '</div>');
+    '</div>' +
+    '<div class="panel" style="margin-top:12px"><b>💸 เทียบราคาจากร้านอื่น (' + (p.i || p.n) + ')</b>' +
+    (rows ? '<div class="tw"><table><tr><th>ร้านค้า</th><th>ราคา</th><th></th></tr>' + rows + '</table></div>' : '<p class="sm" style="margin:6px 0 0">ยังไม่มีร้านอื่นขายสารนี้</p>') + '</div>');
 }
+
 function addToCart(id, buyNow) {
+  if (!STATE.me) return needLogin();
+  if (STATE.me.role !== 'buyer') { closeModal(); return toast('บัญชีผู้ขาย/แอดมินสั่งซื้อไม่ได้'); }
   if (STATE.v !== 2) { closeModal(); openUploadLic(); toast('กรุณายืนยันใบอนุญาตก่อนสั่งซื้อ'); return; }
   const g = +$('#sz').value;
   const ex = STATE.cart.find(c => c.id === id && c.g === g);
@@ -950,7 +693,7 @@ function addToCart(id, buyNow) {
 function openCart() {
   const shops = [...new Set(STATE.cart.map(c => getProd(c.id).s))];
   const sub = STATE.cart.reduce((a, c) => a + getProd(c.id).p * c.g / 50 * c.q, 0);
-  const ship = STATE.cart.length >= 3 ? 0 : (shops.length ? 50 : 0);
+  const ship = 0;
   let shopsHtml = shops.map(s => {
     let items = STATE.cart.map((c, i) => [c, i]).filter(([c]) => getProd(c.id).s === s).map(([c, i]) =>
       '<div class="row" style="justify-content:space-between"><span>' + getProd(c.id).n + ' (' + c.g + 'g)</span>' +
@@ -971,46 +714,9 @@ function openCart() {
 }
 function chgQty(i, d) { STATE.cart[i].q += d; if (STATE.cart[i].q < 1) STATE.cart.splice(i, 1); openCart(); render(); }
 
-async function checkout() {
-  let lastId = '';
-  const newOrders = [];
-  for (const c of STATE.cart) {
-    const p = getProd(c.id);
-    p.sold += c.q;
-    lastId = 'ORD-' + (Math.floor(1000 + Math.random() * 9000));
-    const ord = {
-      id: lastId, pid: p.id, shop: p.s, item: p.n, variant: c.g + 'g · พร้อม COA', qty: c.q, total: p.p * c.g / 50 * c.q,
-      status: 'topay', statusLabel: 'รอชำระเงิน',
-      shipTime: 'เมื่อสักครู่', shipShort: 'รอชำระเงินผ่าน QR PromptPay', shipDesc: 'กรุณาสแกน QR PromptPay เพื่อให้ร้านค้าจัดส่งพัสดุ',
-      carrier: 'J&T Express การจัดส่งมาตรฐาน', tracking: 'รอออกเลขพัสดุ', estDate: '14 ธ.ค. – 17 ธ.ค.',
-      timeline: [{ time: 'เมื่อสักครู่', title: 'สร้างคำสั่งซื้อสำเร็จ', desc: 'รอการชำระเงินผ่านระบบ BioSource Escrow', active: true }],
-      buyer: 'คุณ (ผู้ซื้อทดสอบ)'
-    };
-    STATE.orders.unshift(ord);
-    newOrders.push(ord);
-    await db.from('products').update({ sold: p.sold }).eq('id', p.id);
-  }
-  STATE.cart = [];
-  render();
-  if (newOrders.length) {
-    await db.from('orders').insert(newOrders.map(mapOrderToDb));
-  }
-  if (lastId) openPromptPayQR(lastId);
-}
-
 // ระบบแชทส่วนตัว
-async function startChatWithShop(shop) {
-  let ch = STATE.chats.find(c => c.shop === shop);
-  if (!ch) {
-    const newChat = { shop: shop, buyer: 'คุณ (ผู้ซื้อทดสอบ)', msgs: [{ from: 'sup', text: 'สวัสดีค่ะ ร้าน ' + shop + ' ยินดีให้บริการ สอบถามสเปกสารสกัดหรือขอราคาส่งล็อตใหญ่ได้เลยค่ะ' }] };
-    const { data } = await db.from('chats').insert([newChat]).select();
-    ch = (data && data[0]) ? data[0] : { id: ++STATE.rid, ...newChat };
-    STATE.chats.push(ch);
-  }
-  STATE.activeChatId = ch.id;
-  openChatModal('buyer');
-}
 function openChatList(viewer) {
+  if (viewer === 'buyer' && !STATE.me) return needLogin();
   const list = viewer === 'buyer' ? STATE.chats : STATE.chats.filter(c => c.shop === STATE.sh);
   if (list.length) { STATE.activeChatId = list[0].id; openChatModal(viewer); }
   else openModal('<h3>💬 กล่องข้อความส่วนตัว</h3><p class="sm">ยังไม่มีประวัติการสนทนา</p>');
@@ -1022,137 +728,99 @@ function openChatModal(viewer) {
   let msgsHtml = cur.msgs.map(m => '<div class="' + (m.from === viewer ? 'msg me' : 'msg ot') + '">' + m.text + '</div>').join('');
   openModal('<h3>💬 แชทส่วนตัว (' + (viewer === 'buyer' ? 'คุยกับซัพพลายเออร์' : 'คุยกับลูกค้า') + ')</h3>' +
     '<div class="row">' + tabs + '</div>' +
-    '<div class="panel" style="margin:6px 0;padding:8px 12px;background:#fafafa"><b>คู่สนทนา: ' + (viewer === 'buyer' ? cur.shop : cur.buyer) + '</b> <span class="tg v">✔ ยืนยันใบอนุญาตแล้ว</span></div>' +
+    '<div class="panel" style="margin:6px 0;padding:8px 12px;background:#fafafa"><b>คู่สนทนา: ' + (viewer === 'buyer' ? cur.shop : cur.buyer) + '</b> </div>' +
     '<div class="chat-box" id="cbox">' + msgsHtml + '</div>' +
     '<div class="row"><input id="cmsg" style="flex:1" placeholder="พิมพ์ข้อความสอบถาม หรือเสนอราคาส่งล็อตใหญ่..."><button class="btn" onclick="sendChat(\'' + viewer + '\',' + cur.id + ')">ส่ง</button></div>');
   setTimeout(() => { const b = $('#cbox'); if (b) b.scrollTop = b.scrollHeight; }, 50);
 }
-async function sendChat(viewer, cid) {
-  const txt = $('#cmsg').value.trim(); if (!txt) return;
-  const chatObj = STATE.chats.find(c => c.id === cid);
-  chatObj.msgs.push({ from: viewer, text: txt });
-  openChatModal(viewer);
-  await db.from('chats').update({ msgs: chatObj.msgs }).eq('id', cid);
-}
 
 // 3. หน้า Login ของ Seller Centre และ Developer Portal
-function renderPortalLogin(type) {
-  const isSup = type === 'sup';
-  const title = isSup ? 'Seller Centre' : 'Developer & Admin Portal';
-  const sub = isSup ? 'เครื่องมือจัดการร้านค้าสารสกัดและวัตถุดิบเวชสำอางอย่างมีประสิทธิภาพ' : 'ศูนย์ควบคุมความปลอดภัยและตรวจสอบใบอนุญาต 2 ฝั่ง (Double-Verified)';
-  const nextView = isSup ? 'sup-app' : 'dev-app';
-
-  return '<div class="portal-login-wrap">' +
-    '<div class="portal-top">' +
-      '<div style="display:flex;align-items:center;gap:10px"><b style="font-size:20px;color:var(--orange);cursor:pointer" onclick="STATE.view=\'shop\';render()">🧬 BioSource</b><span style="font-size:18px;color:var(--graphite)">' + title + '</span></div>' +
-      '<button class="btn o" onclick="STATE.view=\'shop\';render()">← กลับหน้าหลักช้อปปิ้ง</button>' +
-    '</div>' +
-    '<div class="portal-body">' +
-      '<div>' +
-        '<h2 style="color:var(--orange);font-size:28px;margin:0 0 8px">' + title + '</h2>' +
-        '<p style="color:var(--mut);font-size:16px;margin:0 0 24px">' + sub + '</p>' +
-        '<div style="font-size:84px;background:var(--graphite);width:160px;height:160px;border-radius:24px;display:flex;align-items:center;justify-content:center;border:3px solid var(--toxic)">' + (isSup ? '🏭' : '🛡️') + '</div>' +
-      '</div>' +
-      '<div class="login-card">' +
-        '<h3 style="margin:0 0 16px">เข้าสู่ระบบ ' + title + '</h3>' +
-        '<div class="row"><input style="width:100%;padding:11px" placeholder="อีเมล / ชื่อผู้ใช้" value="' + (isSup ? 'seller@herbaria.co.th' : 'admin@biosource.co.th') + '"></div>' +
-        '<div class="row"><input style="width:100%;padding:11px" type="password" placeholder="รหัสผ่าน" value="12345678"></div>' +
-        '<button class="btn" style="width:100%;padding:12px;margin-top:8px;font-size:15px" onclick="STATE.view=\'' + nextView + '\';render();toast(\'เข้าสู่ระบบ ' + title + ' สำเร็จ\')">เข้าสู่ระบบ</button>' +
-      '</div>' +
-    '</div>' +
-  '</div>';
-}
 
 // 4. ระบบฝั่งซัพพลายเออร์
 function renderSupplierApp() {
-  const sName = STATE.sh;
-  const info = SHOP_PROFILES[sName];
+  const m = STATE.me, sName = STATE.sh || (m && m.shop) || '';
+  const info = SHOP_PROFILES[sName] || { code: 'SP', bio: '' };
+  const approved = STATE.v === 2;
   const myProds = PRODUCTS.filter(p => p.s === sName);
   const myOrders = STATE.orders.filter(o => o.shop === sName);
   const myChats = STATE.chats.filter(c => c.shop === sName);
   const totalViews = myProds.reduce((a, p) => a + p.views, 0);
   const totalRev = myProds.reduce((a, p) => a + (p.p * p.sold), 0);
   const totalProfit = myProds.reduce((a, p) => a + ((p.p - p.cost) * p.sold), 0);
-
-  let shopOpts = SHOPS.map(s => '<option ' + (s === sName ? 'selected' : '') + '>' + s + '</option>').join('');
+  if (!['products', 'overview', 'ship', 'finance', 'chat'].includes(STATE.supTab)) STATE.supTab = 'products';
   let content = '';
 
-  if (STATE.supTab === 'page') {
-    let postsHtml = info.posts.map(pt =>
-      '<div class="panel" style="margin-bottom:10px">' +
-        '<div class="row" style="margin:0 0 8px"><b>🏭 ' + sName + '</b> <span class="tg v">✔ ร้านค้าทางการ</span><span class="sm">· ' + pt.time + '</span></div>' +
-        '<div style="font-size:14px;line-height:1.55">' + pt.text + '</div>' +
-      '</div>'
-    ).join('');
-    content = '<div style="padding:16px">' +
-      '<div class="panel" style="background:#fafaf8"><b>เกี่ยวกับเพจร้านค้า</b><p class="sm" style="margin:4px 0 0">' + info.bio + '</p></div>' +
-      postsHtml +
-    '</div>';
-  } else if (STATE.supTab === 'products') {
-    let prodsCards = myProds.map(p =>
+  if (STATE.supTab === 'products') {
+    const prodsCards = myProds.map(p =>
       '<div class="card">' +
         '<div class="im">' + drawArt(p) + '<span class="tg ' + (p.ok ? 'v' : 'w') + '" style="position:absolute;top:6px;left:6px">' + (p.ok ? '✔ วางขายอยู่' : '⏳ รอตรวจใบเซอร์') + '</span></div>' +
-        '<div class="bd"><h4>' + p.n + '</h4><div class="sm">' + (p.i || '-') + '</div>' +
+        '<div class="bd"><h4>' + p.n + '</h4><div class="sm">' + p.i + '</div>' +
         '<div class="pr">' + fmt(p.p) + ' <span class="sm">/ 50g</span></div>' +
-        '<div class="sm" style="margin-top:4px">เข้าชม ' + p.views + ' · ขายแล้ว ' + p.sold + ' ชิ้น</div></div>' +
+        '<div class="sm" style="margin-top:4px">เข้าชม ' + p.views + ' · ขายแล้ว ' + p.sold + ' ชิ้น</div>' +
+        (!p.ok && p.seller_id === m.id ? '<button class="btn o" style="margin-top:6px;padding:3px 10px;font-size:12px" onclick="delSupProd(' + p.id + ')">ลบรายการนี้</button>' : '') +
+        '</div>' +
       '</div>'
     ).join('');
-
+    const catOpts = '<option value="">เลือกหมวดหมู่</option>' + CATS.filter(c => c[0] !== 'all').map(c => '<option value="' + c[0] + '">' + c[2] + '</option>').join('');
     const prevContent = STATE.supNewImg ? '<img src="' + STATE.supNewImg + '">' : '🖼️';
-
-    content = '<div style="padding:16px">' +
+    const form = approved ?
       '<div class="panel" style="background:#fafafa">' +
-        '<b>➕ ลงขายสารสกัดใหม่ในร้าน (บันทึกลง Supabase ทันที · บังคับแนบใบเซอร์ COA/MSDS)</b>' +
+        '<b>➕ ลงขายสารสกัดใหม่ในร้าน (บังคับแนบใบเซอร์ COA/MSDS เป็น PDF)</b>' +
         '<div class="img-upload-box">' +
           '<div class="img-prev" id="sup-img-prev">' + prevContent + '</div>' +
           '<div style="flex:1">' +
-            '<div style="font-weight:600;font-size:13.5px">📷 รูปภาพสินค้า / ขวดสารสกัดตัวอย่าง</div>' +
-            '<div class="sm" style="margin-bottom:4px">รองรับไฟล์ JPG, PNG (แสดงภาพตัวอย่างทันทีบนหน้าร้าน)</div>' +
-            '<input type="file" accept="image/*" style="padding:4px 8px;font-size:12.5px" onchange="handleSupImg(this)">' +
+            '<div style="font-weight:600;font-size:13.5px">📷 รูปภาพสินค้า (ไม่บังคับ)</div>' +
+            '<div class="sm" style="margin-bottom:4px">JPG, PNG, WebP ไม่เกิน 1.5 MB</div>' +
+            '<input type="file" accept="image/jpeg,image/png,image/webp" style="padding:4px 8px;font-size:12.5px" onchange="handleSupImg(this)">' +
           '</div>' +
         '</div>' +
-        '<div class="row"><input id="sn" placeholder="ชื่อสารสกัด"><input id="si" placeholder="INCI Name">' +
-        '<select id="sc_cat"><option value="white">หมวด: ไวท์เทนนิ่ง</option><option value="acne">หมวด: ลดสิว</option><option value="aging">หมวด: ชะลอวัย</option><option value="pres">หมวด: สารกันเสีย</option><option value="nat">หมวด: สารสกัดธรรมชาติ</option></select>' +
-        '<input id="sp" type="number" placeholder="ราคาขาย 50g (บาท)"><input id="sc" type="number" placeholder="ต้นทุน 50g (บาท)"></div>' +
-        '<div class="row"><label><input type="checkbox" class="sdoc" onchange="chkSupDoc()"> แนบใบอนุญาตนำเข้า/จำหน่าย</label><label><input type="checkbox" class="sdoc" onchange="chkSupDoc()"> แนบเอกสาร COA</label><label><input type="checkbox" class="sdoc" onchange="chkSupDoc()"> แนบเอกสาร MSDS</label></div>' +
+        '<div class="row"><input id="sn" maxlength="150" placeholder="ชื่อสารสกัด"><input id="si" maxlength="150" placeholder="INCI Name"><select id="sc_cat">' + catOpts + '</select></div>' +
+        '<div class="row"><input id="sp" type="number" min="1" placeholder="ราคาขาย 50g (บาท)"><input id="sc" type="number" min="0" placeholder="ต้นทุน 50g (บาท)"></div>' +
+        '<div class="row"><label class="sm">ไฟล์ COA (PDF)<br><input type="file" id="f-coa" accept="application/pdf" onchange="chkSupDoc()"></label><label class="sm">ไฟล์ MSDS (PDF)<br><input type="file" id="f-msds" accept="application/pdf" onchange="chkSupDoc()"></label></div>' +
         '<button class="btn" id="sbtn" disabled onclick="addSupProd()">ลงขายสินค้าและส่งตรวจใบเซอร์</button>' +
-      '</div>' +
-      '<div class="prod-grid">' + prodsCards + '</div>' +
-    '</div>';
+      '</div>' :
+      '<div class="panel" style="background:#fff7e6;border-color:#f5c26b"><b>' + (STATE.v === 1 ? '⏳ ร้านของคุณกำลังรอทีมงานตรวจสอบ' : '⚠️ ใบอนุญาตร้านยังไม่ผ่านการอนุมัติ') + '</b><div class="sm" style="margin-top:4px">' + (STATE.v === 1 ? 'เมื่อทีมงานอนุมัติแล้ว คุณจะลงขายสินค้าได้ที่หน้านี้' : 'กรุณาติดต่อทีมงานเพื่อตรวจสอบเอกสารอีกครั้ง') + '</div></div>';
+    content = '<div style="padding:16px">' + form + '<div class="prod-grid">' + prodsCards + '</div></div>';
   } else if (STATE.supTab === 'overview') {
-    let rows = myProds.map(p => '<tr><td><b>' + p.n + '</b><div class="sm">' + (p.i || '-') + '</div></td><td>' + p.views.toLocaleString() + ' ครั้ง</td><td>' + p.sold + ' ชิ้น</td><td>' + fmt(p.p) + '</td><td style="color:#16a34a;font-weight:600">' + fmt((p.p - p.cost) * p.sold) + '</td></tr>').join('');
+    const rows = myProds.map(p => '<tr><td><b>' + p.n + '</b><div class="sm">' + p.i + '</div></td><td>' + p.views.toLocaleString() + ' ครั้ง</td><td>' + p.sold + ' ชิ้น</td><td>' + fmt(p.p) + '</td><td style="color:#16a34a;font-weight:600">' + fmt((p.p - p.cost) * p.sold) + '</td></tr>').join('');
     content = '<div style="padding:16px"><div class="kp">' +
-      '<div>จำนวนการเข้าชมเพจร้านค้า<b>' + totalViews.toLocaleString() + ' ครั้ง</b></div>' +
-      '<div>ยอดขายรวม (Sample)<b>' + fmt(totalRev) + '</b></div>' +
-      '<div>กำไรสุทธิโดยประมาณ<b style="color:#16a34a">' + fmt(totalProfit) + '</b></div>' +
+      '<div>จำนวนการเข้าชมสินค้า<b>' + totalViews.toLocaleString() + ' ครั้ง</b></div>' +
+      '<div>ยอดขายรวม (ประมาณการ)<b>' + fmt(totalRev) + '</b></div>' +
+      '<div>กำไรโดยประมาณ<b style="color:#16a34a">' + fmt(totalProfit) + '</b></div>' +
       '<div>แชทลูกค้าขอราคาส่ง<b>' + myChats.length + ' รายการ</b></div>' +
-      '</div><div class="tw"><table><tr><th>ชื่อสารสกัด</th><th>การเข้าชม</th><th>ขายแล้ว</th><th>ราคาขาย (50g)</th><th>กำไรสุทธิ</th></tr>' + rows + '</table></div></div>';
+      '</div><div class="tw"><table><tr><th>ชื่อสารสกัด</th><th>การเข้าชม</th><th>ขายแล้ว</th><th>ราคาขาย (50g)</th><th>กำไรโดยประมาณ</th></tr>' + rows + '</table></div></div>';
   } else if (STATE.supTab === 'ship') {
-    let rows = myOrders.map(o => '<tr><td><b>' + o.id + '</b></td><td>' + o.buyer + '</td><td>' + o.item + '</td><td><span class="tg ' + (o.status === 'torate' ? 'v' : 'w') + '">' + o.shipShort + '</span></td><td>' + (o.status === 'toship' ? '<button class="btn" onclick="shipOrder(\'' + o.id + '\')">กดจัดส่งพัสดุ</button>' : 'เรียบร้อย') + '</td></tr>').join('') || '<tr><td colspan="5" class="sm">ยังไม่มีรายการสั่งซื้อ</td></tr>';
-    content = '<div style="padding:16px"><h3>🚚 จัดการการขนส่งและคำสั่งซื้อ</h3><div class="tw"><table><tr><th>รหัสออเดอร์</th><th>ผู้ซื้อ (ยืนยันแล้ว)</th><th>รายการ</th><th>สถานะขนส่ง</th><th>จัดการ</th></tr>' + rows + '</table></div></div>';
+    const rows = myOrders.filter(o => o.status !== 'cancelled').map(o => '<tr><td><b>' + o.id + '</b></td>' +
+      '<td>' + o.shipName + ' · ' + o.shipPhone + '<div class="sm" style="white-space:normal;max-width:260px">' + o.shipAddr + '</div></td>' +
+      '<td>' + o.item + '<div class="sm">' + o.variant + ' × ' + o.qty + '</div></td>' +
+      '<td><span class="tg ' + (o.status === 'torate' ? 'v' : 'w') + '">' + o.shipShort + '</span></td>' +
+      '<td>' + (o.status === 'toship' ? '<button class="btn" onclick="shipOrder(\'' + o.id + '\')">กดจัดส่งพัสดุ</button>' : o.status === 'topay' ? 'รอผู้ซื้อชำระเงิน' : 'เรียบร้อย') + '</td></tr>').join('') || '<tr><td colspan="5" class="sm">ยังไม่มีรายการสั่งซื้อ</td></tr>';
+    content = '<div style="padding:16px"><h3>🚚 จัดการการขนส่งและคำสั่งซื้อ</h3><div class="tw"><table><tr><th>รหัสออเดอร์</th><th>ผู้รับ / ที่อยู่จัดส่ง</th><th>รายการ</th><th>สถานะขนส่ง</th><th>จัดการ</th></tr>' + rows + '</table></div></div>';
   } else if (STATE.supTab === 'finance') {
-    let rows = myOrders.map(o => '<tr><td>' + o.id + '</td><td><b>' + fmt(o.total) + '</b></td><td><span class="tg v">โอนเข้าบัญชีร้านค้าแล้ว</span></td></tr>').join('');
-    content = '<div style="padding:16px"><div class="kp"><div>ยอดเงินรอโอนเข้าบัญชี<b>' + fmt(totalRev * 0.15) + '</b></div><div>ยอดเงินโอนสำเร็จแล้ว<b style="color:var(--orange)">' + fmt(totalRev * 0.85) + '</b></div></div>' +
-      '<div class="tw"><table><tr><th>รหัสออเดอร์</th><th>ยอดเงิน</th><th>สถานะการโอน</th></tr>' + rows + '</table></div></div>';
+    const rows = myOrders.map(o => '<tr><td>' + o.id + '</td><td><b>' + fmt(o.total) + '</b></td><td><span class="tg ' + (o.status === 'torate' ? 'v' : 'w') + '">' + (o.status === 'torate' ? 'ผู้ซื้อยืนยันรับแล้ว' : o.status === 'topay' ? 'รอผู้ซื้อชำระ' : o.status === 'cancelled' ? 'ยกเลิกแล้ว' : 'รอผู้ซื้อยืนยันรับ') + '</span></td></tr>').join('');
+    content = '<div style="padding:16px"><div class="kp"><div>ยอดที่ชำระแล้ว รอผู้ซื้อยืนยันรับ<b>' + fmt(myOrders.filter(o => o.status === 'toship' || o.status === 'toreceive').reduce((a, o) => a + o.total, 0)) + '</b></div><div>ยอดที่ผู้ซื้อยืนยันรับแล้ว<b style="color:var(--orange)">' + fmt(myOrders.filter(o => o.status === 'torate').reduce((a, o) => a + o.total, 0)) + '</b></div></div>' +
+      '<div class="tw"><table><tr><th>รหัสออเดอร์</th><th>ยอดเงิน</th><th>สถานะ</th></tr>' + rows + '</table></div></div>';
   } else if (STATE.supTab === 'chat') {
-    let chatsHtml = myChats.map(c => '<div class="panel" style="display:flex;justify-content:space-between;align-items:center"><div><b>👤 ' + c.buyer + '</b> <span class="tg v">✔ ยืนยันใบอนุญาตแล้ว</span><div class="sm">ข้อความล่าสุด: "' + c.msgs[c.msgs.length - 1].text + '"</div></div><button class="btn" onclick="STATE.activeChatId=' + c.id + ';openChatModal(\'sup\')">เปิดแชทพูดคุย</button></div>').join('') || '<p class="sm">ยังไม่มีข้อความจากลูกค้า</p>';
+    const last = c => c.msgs.length ? c.msgs[c.msgs.length - 1].text : '(ยังไม่มีข้อความ)';
+    const chatsHtml = myChats.map(c => '<div class="panel" style="display:flex;justify-content:space-between;align-items:center"><div><b>👤 ' + c.buyer + '</b> <div class="sm">ข้อความล่าสุด: "' + last(c) + '"</div></div><button class="btn" onclick="STATE.activeChatId=' + c.id + ';openChatModal(\'sup\')">เปิดแชทพูดคุย</button></div>').join('') || '<p class="sm">ยังไม่มีข้อความจากลูกค้า</p>';
     content = '<div style="padding:16px"><h3>💬 แชทลูกค้าส่วนตัว (สอบถามสูตร & ขอใบเสนอราคาล็อตใหญ่)</h3>' + chatsHtml + '</div>';
   }
 
-  return '<div class="main-hdr"><div class="hdr-inner"><div class="brand-logo">🏭 Seller Centre · จัดการเพจร้านค้า</div>' +
-    '<div class="hdr-actions"><select style="color:#242624;padding:5px 10px;border-radius:6px" onchange="STATE.sh=this.value;render()">' + shopOpts + '</select><button class="me-pill" onclick="STATE.view=\'shop\';render()">ออกจากระบบ</button></div></div></div>' +
+  const tab = (k, label) => '<div class="fb-tab ' + (STATE.supTab === k ? 'on' : '') + '" onclick="STATE.supTab=\'' + k + '\';render()">' + label + '</div>';
+  return '<div class="main-hdr"><div class="hdr-inner"><div class="brand-logo">🏭 Seller Centre · จัดการร้านค้า</div>' +
+    '<div class="hdr-actions"><button class="me-pill" onclick="logout()">ออกจากระบบ</button></div></div></div>' +
     '<main>' +
       '<div class="fb-shop-wrap">' +
         '<div class="fb-cover">' +
-          '<div class="fb-cover-badge">✔ Official Lab Supplier · บัญชีซัพพลายเออร์ที่ผ่านการรับรอง</div>' +
-          '<div style="font-size:13px;opacity:0.95">' + info.bio + '</div>' +
+          '<div class="fb-cover-badge">' + (approved ? '✔ บัญชีผู้ขายผ่านการอนุมัติจากทีมงาน' : '⏳ บัญชีผู้ขายรอการอนุมัติ') + '</div>' +
+          '<div style="font-size:13px;opacity:0.95">' + (info.bio || '') + '</div>' +
         '</div>' +
         '<div class="fb-profile-bar">' +
           '<div class="fb-avatar-box">' +
-            '<div class="fb-avatar">' + info.code + '<span class="fb-official-tag">ร้านค้าทางการ</span></div>' +
+            '<div class="fb-avatar">' + info.code + '</div>' +
             '<div style="padding-bottom:4px">' +
-              '<h2 style="margin:0;font-size:20px;display:flex;align-items:center;gap:6px">' + sName + ' <span style="color:var(--orange);font-size:16px">✔</span></h2>' +
-              '<div class="sm" style="margin-top:2px">⭐ <b>' + info.rating + '</b> &nbsp;|&nbsp; <b>' + info.followers + '</b> ผู้ติดตาม &nbsp;|&nbsp; สินค้า ' + myProds.length + ' รายการ</div>' +
+              '<h2 style="margin:0;font-size:20px">' + sName + '</h2>' +
+              '<div class="sm" style="margin-top:2px">สินค้า ' + myProds.length + ' รายการ</div>' +
             '</div>' +
           '</div>' +
           '<div class="fb-shop-actions">' +
@@ -1160,14 +828,7 @@ function renderSupplierApp() {
             '<button class="btn" onclick="STATE.supTab=\'chat\';render()">💬 แชทลูกค้า (' + myChats.length + ')</button>' +
           '</div>' +
         '</div>' +
-        '<div class="fb-tabs">' +
-          '<div class="fb-tab ' + (STATE.supTab === 'page' ? 'on' : '') + '" onclick="STATE.supTab=\'page\';render()">📢 ร้านค้า (ฟีดเพจ)</div>' +
-          '<div class="fb-tab ' + (STATE.supTab === 'products' ? 'on' : '') + '" onclick="STATE.supTab=\'products\';render()">🧪 รายการสินค้า (' + myProds.length + ')</div>' +
-          '<div class="fb-tab ' + (STATE.supTab === 'overview' ? 'on' : '') + '" onclick="STATE.supTab=\'overview\';render()">📊 ภาพรวม & กำไร</div>' +
-          '<div class="fb-tab ' + (STATE.supTab === 'ship' ? 'on' : '') + '" onclick="STATE.supTab=\'ship\';render()">🚚 การขนส่ง</div>' +
-          '<div class="fb-tab ' + (STATE.supTab === 'finance' ? 'on' : '') + '" onclick="STATE.supTab=\'finance\';render()">💳 การชำระเงิน</div>' +
-          '<div class="fb-tab ' + (STATE.supTab === 'chat' ? 'on' : '') + '" onclick="STATE.supTab=\'chat\';render()">💬 แชท (' + myChats.length + ')</div>' +
-        '</div>' +
+        '<div class="fb-tabs">' + tab('products', '🧪 รายการสินค้า (' + myProds.length + ')') + tab('overview', '📊 ภาพรวม') + tab('ship', '🚚 การขนส่ง') + tab('finance', '💳 การชำระเงิน') + tab('chat', '💬 แชท (' + myChats.length + ')') + '</div>' +
         content +
       '</div>' +
     '</main>';
@@ -1176,60 +837,20 @@ function renderSupplierApp() {
 function handleSupImg(inp) {
   const file = inp.files && inp.files[0];
   if (!file) return;
-  const reader = new FileReader();
-  reader.onload = e => {
-    STATE.supNewImg = e.target.result;
-    const prev = $('#sup-img-prev');
-    if (prev) prev.innerHTML = '<img src="' + STATE.supNewImg + '">';
-    toast('อัปโหลดรูปภาพสินค้าแล้ว');
-  };
-  reader.readAsDataURL(file);
-}
-function chkSupDoc() { $('#sbtn').disabled = ![...document.querySelectorAll('.sdoc')].every(c => c.checked); }
-
-async function addSupProd() {
-  const n = $('#sn').value.trim(), p = +$('#sp').value, c = +$('#sc').value || Math.round(p * 0.5);
-  const cat = $('#sc_cat') ? $('#sc_cat').value : 'nat';
-  if (!n || !p) { toast('กรอกข้อมูลให้ครบ'); return; }
-  const newProdRow = { n, i: $('#si').value || '-', c: cat, s: STATE.sh, lv: 1, p, views: 1, sold: 0, cost: c, k: n, ok: 0, img: STATE.supNewImg || null };
-  const { data } = await db.from('products').insert([newProdRow]).select();
-  const insertedProd = (data && data[0]) ? data[0] : { id: PRODUCTS.length + 1, ...newProdRow };
-  PRODUCTS.push(insertedProd);
-  STATE.supNewImg = '';
-
-  const newSupLic = { role: 'sup', name: STATE.sh, doc: 'ลงขายสารใหม่: ' + n + ' (แนบ COA/MSDS แล้ว)', pid: insertedProd.id, status: 'pending' };
-  const { data: licData } = await db.from('licenses').insert([newSupLic]).select();
-  const insertedLic = (licData && licData[0]) ? licData[0] : { id: ++STATE.rid, ...newSupLic };
-  STATE.qSup.push(insertedLic);
-
-  STATE.supTab = 'products'; render(); toast('บันทึกสินค้าลง Supabase และส่งตรวจใบเซอร์แล้ว');
-}
-
-async function shipOrder(oid) {
-  const o = STATE.orders.find(x => x.id === oid);
-  o.status = 'toreceive';
-  o.statusLabel = 'อยู่ระหว่างขนส่ง';
-  o.shipTime = 'เมื่อสักครู่';
-  o.shipShort = 'ระหว่างขนส่ง';
-  o.shipDesc = 'พัสดุถูกส่งมอบให้บริษัทขนส่งเรียบร้อยแล้ว';
-  o.timeline.unshift({ time: 'เมื่อสักครู่', title: 'ระหว่างขนส่ง', desc: 'ร้านค้าจัดส่งพัสดุพร้อมใบเซอร์ COA เรียบร้อย', active: true });
-  render(); toast('อัปเดตสถานะการจัดส่งลง Supabase แล้ว');
-  await db.from('orders').update(mapOrderToDb(o)).eq('id', o.id);
+  if (!/^image\/(png|jpe?g|webp)$/.test(file.type) || file.size > 1500000) { inp.value = ''; STATE.supNewFile = null; return toast('รองรับ JPG/PNG/WebP ไม่เกิน 1.5 MB'); }
+  STATE.supNewFile = file;
+  if (STATE.supNewImg) URL.revokeObjectURL(STATE.supNewImg);
+  STATE.supNewImg = URL.createObjectURL(file);
+  const prev = $('#sup-img-prev');
+  if (prev) { const im = document.createElement('img'); im.src = STATE.supNewImg; prev.replaceChildren(im); }
 }
 
 // 5. ระบบฝั่งผู้พัฒนาแพลตฟอร์ม
 function renderDevApp() {
-  const totalSales = PRODUCTS.reduce((a, p) => a + (p.p * p.sold), 0);
+  const totalSales = STATE.orders.filter(o => o.status !== 'topay' && o.status !== 'cancelled').reduce((a, o) => a + o.total, 0);
   let body = '';
   if (STATE.devTab === 'overview') {
-    const chartData = [
-      { lbl: 'ก.ค.', val: 185000, pct: 35 },
-      { lbl: 'ส.ค.', val: 260000, pct: 48 },
-      { lbl: 'ก.ย.', val: 340000, pct: 62 },
-      { lbl: 'ต.ค.', val: 425000, pct: 76 },
-      { lbl: 'พ.ย.', val: 510000, pct: 88 },
-      { lbl: 'ธ.ค. (ปัจจุบัน)', val: totalSales, pct: 100 }
-    ];
+    const chartData = monthlyData();
     let barsHtml = chartData.map(d =>
       '<div class="bar-col">' +
         '<div class="bar-val">' + fmt(d.val) + '</div>' +
@@ -1239,8 +860,8 @@ function renderDevApp() {
     ).join('');
 
     body = '<div class="kp">' +
-      '<div>ผู้ใช้งานทั้งหมดในระบบ<b>348 บัญชี</b></div>' +
-      '<div>ซัพพลายเออร์ที่ผ่านเกณฑ์<b>42 บริษัท</b></div>' +
+      '<div>ผู้ใช้งานทั้งหมดในระบบ<b>' + STATE.stats.users + ' บัญชี</b></div>' +
+      '<div>ผู้ขายที่สมัครแล้ว<b>' + STATE.stats.sellers + ' ร้าน</b></div>' +
       '<div>มูลค่าซื้อขายรวมบนแอป<b>' + fmt(totalSales) + '</b></div>' +
       '<div>ใบอนุญาตรอตรวจสอบ<b>' + (STATE.qBuyer.length + STATE.qSup.length) + ' รายการ</b></div>' +
       '</div>' +
@@ -1249,53 +870,398 @@ function renderDevApp() {
         '<div class="chart-wrap">' + barsHtml + '</div>' +
       '</div>';
   } else if (STATE.devTab === 'lic-buyer') {
-    let rows = STATE.qBuyer.map(q => '<tr><td><b>' + q.name + '</b></td><td><span class="tg">' + (q.type || '-') + '</span></td><td>' + q.doc + '</td><td><button class="btn" onclick="approveBuyer(' + q.id + ',true)">✔ อนุมัติ</button> <button class="btn w" onclick="approveBuyer(' + q.id + ',false)">✕ ไม่อนุมัติ</button></td></tr>').join('') || '<tr><td colspan="4" class="sm">ไม่มีรายการค้างตรวจสอบ</td></tr>';
+    let rows = STATE.qBuyer.map(q => '<tr><td><b>' + q.name + '</b></td><td><span class="tg">' + q.type + '</span></td><td>' + q.doc + (q.file_path ? ' <a style="color:var(--orange);cursor:pointer" onclick="viewLic(\'' + q.file_path + '\')">เปิดไฟล์</a>' : '') + '</td><td><button class="btn" onclick="approveBuyer(' + q.id + ',true)">✔ อนุมัติ</button> <button class="btn w" onclick="approveBuyer(' + q.id + ',false)">✕ ไม่อนุมัติ</button></td></tr>').join('') || '<tr><td colspan="4" class="sm">ไม่มีรายการค้างตรวจสอบ</td></tr>';
     body = '<div class="panel"><h3>🛍️ ตรวจสอบและอนุมัติใบอนุญาต — ฝั่งผู้ใช้</h3><div class="tw"><table><tr><th>ชื่อผู้ขออนุมัติ</th><th>ประเภท</th><th>เอกสารที่อัปโหลด</th><th>การดำเนินการ</th></tr>' + rows + '</table></div></div>';
   } else if (STATE.devTab === 'lic-sup') {
-    let rows = STATE.qSup.map(q => '<tr><td><b>' + q.name + '</b></td><td>' + q.doc + '</td><td><button class="btn" onclick="approveSup(' + q.id + ',true)">✔ อนุมัติ</button> <button class="btn w" onclick="approveSup(' + q.id + ',false)">✕ ไม่อนุมัติ</button></td></tr>').join('') || '<tr><td colspan="3" class="sm">ไม่มีรายการค้างตรวจสอบ</td></tr>';
+    let rows = STATE.qSup.map(q => '<tr><td><b>' + q.name + '</b></td><td>' + q.doc + (q.pid ? ' <a style="color:var(--orange);cursor:pointer" onclick="openDoc(' + q.pid + ',\'COA\')">เปิด COA</a> · <a style="color:var(--orange);cursor:pointer" onclick="openDoc(' + q.pid + ',\'MSDS\')">เปิด MSDS</a>' : '') + '</td><td><button class="btn" onclick="approveSup(' + q.id + ',true)">✔ อนุมัติ</button> <button class="btn w" onclick="approveSup(' + q.id + ',false)">✕ ไม่อนุมัติ</button></td></tr>').join('') || '<tr><td colspan="3" class="sm">ไม่มีรายการค้างตรวจสอบ</td></tr>';
     body = '<div class="panel"><h3>🏭 ตรวจสอบและอนุมัติใบอนุญาต — ฝั่งซัพพลายเออร์</h3><div class="tw"><table><tr><th>ชื่อบริษัทซัพพลายเออร์</th><th>เอกสารรับรอง / ใบเซอร์สารสกัด</th><th>การดำเนินการ</th></tr>' + rows + '</table></div></div>';
+  } else if (STATE.devTab === 'pay') {
+    const pend = STATE.orders.filter(o => o.status === 'topay');
+    const rows = pend.map(o => '<tr><td><b>' + o.id + '</b><div class="sm">' + new Date(o.created).toLocaleString('th-TH') + '</div></td><td>' + o.shop + '</td><td>' + o.buyer + '</td><td><b>' + fmt(o.total) + '</b></td><td><button class="btn" onclick="adminPay(\'' + o.id + '\')">✔ ยืนยันรับเงินแล้ว</button></td></tr>').join('') || '<tr><td colspan="5" class="sm">ไม่มีออเดอร์รอชำระเงิน</td></tr>';
+    body = '<div class="panel"><h3>💳 ยืนยันการรับเงิน</h3>' +
+      (STATE.trial ? '<p class="sm" style="color:#b45309">⚠️ โหมดทดลองเปิดอยู่ ผู้ซื้อกดยืนยันชำระเงินเองได้ (ห้ามใช้กับเงินจริง) ปิดโหมดด้วย: update app_settings set value=\'off\' where key=\'trial_payments\';</p>' : '<p class="sm">ตรวจยอดเงินเข้าบัญชีให้ตรงกับยอดออเดอร์ก่อนกดยืนยัน เมื่อยืนยันแล้วร้านค้าจะเห็นออเดอร์ใน "ที่ต้องจัดส่ง"</p>') +
+      '<div class="tw"><table><tr><th>ออเดอร์</th><th>ร้านค้า</th><th>ผู้ซื้อ</th><th>ยอดเงิน</th><th>การดำเนินการ</th></tr>' + rows + '</table></div></div>';
   }
 
   return '<div class="main-hdr"><div class="hdr-inner"><div class="brand-logo">🛡️ Developer & Admin Portal</div>' +
-    '<div class="hdr-actions"><button class="me-pill" onclick="STATE.view=\'shop\';render();toast(\'ออกจากระบบแอดมินแล้ว\')">ออกจากระบบ</button></div></div></div>' +
+    '<div class="hdr-actions"><button class="me-pill" onclick="logout()">ออกจากระบบ</button></div></div></div>' +
     '<main><div class="tabs">' +
     '<button class="' + (STATE.devTab === 'overview' ? 'on' : '') + '" onclick="STATE.devTab=\'overview\';render()">📊 ภาพรวมแอป</button>' +
     '<button class="' + (STATE.devTab === 'lic-buyer' ? 'on' : '') + '" onclick="STATE.devTab=\'lic-buyer\';render()">🛍️ ใบอนุญาตฝั่งผู้ใช้ (' + STATE.qBuyer.length + ')</button>' +
     '<button class="' + (STATE.devTab === 'lic-sup' ? 'on' : '') + '" onclick="STATE.devTab=\'lic-sup\';render()">🏭 ใบอนุญาตฝั่งซัพพลายเออร์ (' + STATE.qSup.length + ')</button>' +
+    '<button class="' + (STATE.devTab === 'pay' ? 'on' : '') + '" onclick="STATE.devTab=\'pay\';render()">💳 ยืนยันรับเงิน (' + STATE.orders.filter(o => o.status === 'topay').length + ')</button>' +
     '</div>' + body + '</main>';
 }
 
-async function approveBuyer(id, ok) {
-  const q = STATE.qBuyer.find(x => x.id === id);
-  STATE.qBuyer = STATE.qBuyer.filter(x => x.id !== id);
-  if (q && (q.name || '').includes('คุณ')) STATE.v = ok ? 2 : 0;
-  render(); toast(ok ? 'อนุมัติใบอนุญาตฝั่งผู้ใช้แล้ว' : 'ปฏิเสธคำขอแล้ว');
-  await db.from('licenses').update({ status: ok ? 'approved' : 'rejected' }).eq('id', id);
+
+// ===== BioSource: Supabase auth + data layer =====
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const LOGO = '<svg width="30" height="30" viewBox="0 0 32 32" style="vertical-align:middle"><path d="M16 2l12 7v14l-12 7-12-7V9z" fill="#2FFACA"/><path d="M16 9c-4 3-5 8-1 14 5-1 8-6 5-12-1-1-2-2-4-2z" fill="#021325"/><circle cx="22" cy="10" r="2" fill="#021325"/></svg>';
+const safeImg = u => (typeof u === 'string' && /^(data:image\/(png|jpe?g|webp|gif);base64,[A-Za-z0-9+\/=]+|https:\/\/[^\s"'<>]+)$/.test(u)) ? u : '';
+function normProd(p) { return { ...p, n: esc(p.n), i: esc(p.i || ''), s: esc(p.s), k: esc(p.k || ''), c: esc(p.c || 'nat'), p: Number(p.p), cost: Number(p.cost || 0), views: Number(p.views || 0), sold: Number(p.sold || 0), lv: Number(p.lv || 0), ok: Number(p.ok || 0), img: safeImg(p.img) }; }
+function ensureShop(n) { if (!SHOP_PROFILES[n]) { SHOP_PROFILES[n] = { code: n.slice(0, 2).toUpperCase(), bio: 'ร้านค้าสารสกัดบน BioSource' }; SHOPS.push(n); } }
+Object.assign(STATE, { orders: [], chats: [], qBuyer: [], qSup: [], me: null, err: '', loading: true, auth: 'login', stats: { users: 0, sellers: 0 }, trial: false, viewed: new Set(), supNewFile: null });
+
+function needLogin() { closeModal(); STATE.view = 'auth'; STATE.auth = 'login'; render(); toast('กรุณาเข้าสู่ระบบหรือสมัครสมาชิกก่อน'); }
+function openSeller() { const m = STATE.me; STATE.auth = 'login'; STATE.view = m && m.role === 'seller' ? 'sup-app' : m && m.role === 'admin' ? 'dev-app' : 'sauth'; render(); }
+function refocusQ() { const i = document.getElementById('qs'); if (i) { i.focus(); i.setSelectionRange(i.value.length, i.value.length); } }
+
+function mapOrderFromDb(r) {
+  return { id: r.id, gid: r.group_id, created: r.created_at, pid: r.pid, shop: esc(r.shop), item: esc(r.item), variant: esc(r.variant), qty: r.qty, total: Number(r.total || 0), status: r.status,
+    statusLabel: esc(r.status_label), shipTime: esc(r.ship_time), shipShort: esc(r.ship_short), shipDesc: esc(r.ship_desc), carrier: esc(r.carrier), tracking: esc(r.tracking), estDate: esc(r.est_date),
+    timeline: (Array.isArray(r.timeline) ? r.timeline : []).map(t => ({ time: esc(t.time), title: esc(t.title), desc: esc(t.desc), active: !!t.active })), buyer: esc(r.buyer),
+    shipName: esc(r.ship_name), shipPhone: esc(r.ship_phone), shipAddr: esc(r.ship_address) };
+}
+function applyOrder(row) { const o = mapOrderFromDb(row), i = STATE.orders.findIndex(x => x.id === o.id); if (i >= 0) STATE.orders[i] = o; else STATE.orders.unshift(o); return o; }
+
+async function loadProfile(user) {
+  const { data, error } = await db.from('profiles').select('*').eq('id', user.id).single();
+  if (error || !data) { await db.auth.signOut(); STATE.me = null; return false; }
+  STATE.me = { id: data.id, role: data.role, name: esc(data.name), shop: data.shop ? esc(data.shop) : null, email: esc(user.email), phone: data.phone || '', address: data.address || '' };
+  STATE.v = data.license_status === 'approved' ? 2 : data.license_status === 'pending' ? 1 : 0;
+  STATE.vt = data.buyer_type || 'oem';
+  if (STATE.me.shop) { ensureShop(STATE.me.shop); STATE.sh = STATE.me.shop; }
+  return true;
+}
+async function loadMine() {
+  const m = STATE.me; if (!m) return;
+  const [o, c, l] = await Promise.all([
+    db.from('orders').select('*').order('created_at', { ascending: false }),
+    db.from('chats').select('*').order('id'),
+    m.role === 'admin' ? db.from('licenses').select('*').eq('status', 'pending').order('id') : Promise.resolve({ data: [] })
+  ]);
+  STATE.orders = (o.data || []).map(mapOrderFromDb);
+  const chats = c.data || []; let msgs = [];
+  if (chats.length) { const r = await db.from('chat_messages').select('*').in('chat_id', chats.map(x => x.id)).order('id'); msgs = r.data || []; }
+  STATE.chats = chats.map(x => ({ id: x.id, shop: esc(x.shop), buyer: esc(x.buyer), msgs: msgs.filter(y => y.chat_id === x.id).map(y => ({ from: y.from_role, text: esc(y.text) })) }));
+  const L = (l.data || []).map(x => ({ id: x.id, role: x.role, pid: x.pid, name: esc(x.name), doc: esc(x.doc), type: x.type ? (BUYER_TYPES[x.type] || '-') : '-', file_path: /^[\w.\-\/]+$/.test(x.file_path || '') ? x.file_path : '' }));
+  STATE.qBuyer = L.filter(x => x.role === 'buyer'); STATE.qSup = L.filter(x => x.role === 'sup');
+  if (m.role === 'admin') { const p = await db.from('profiles').select('role'); const a = p.data || []; STATE.stats = { users: a.length, sellers: a.filter(x => x.role === 'seller').length }; }
+}
+async function initSupabaseData() {
+  STATE.loading = true;
+  try {
+    const { data, error } = await db.from('products').select('*').order('id');
+    if (error) throw error;
+    PRODUCTS = data.map(normProd); PRODUCTS.forEach(p => ensureShop(p.s)); STATE.err = '';
+    const st = await db.from('app_settings').select('*');
+    STATE.trial = ((st.data || []).find(x => x.key === 'trial_payments') || {}).value === 'on';
+    await loadMine();
+  } catch (e) { STATE.err = 'โหลดข้อมูลจากฐานข้อมูลไม่สำเร็จ: ' + esc(e.message || e); }
+  STATE.loading = false; render();
+}
+async function afterLogin() {
+  await initSupabaseData();
+  const m = STATE.me;
+  STATE.view = m.role === 'admin' ? 'dev-app' : m.role === 'seller' ? 'sup-app' : 'shop';
+  STATE.supTab = 'products'; startRealtime(); render(); toast('ยินดีต้อนรับ ' + m.name);
+}
+async function logout() {
+  stopRealtime();
+  await db.auth.signOut();
+  Object.assign(STATE, { me: null, v: 0, vt: 'oem', orders: [], chats: [], qBuyer: [], qSup: [], cart: [], view: 'shop', stats: { users: 0, sellers: 0 } });
+  closeModal(); render(); toast('ออกจากระบบแล้ว');
+}
+async function doAuth() {
+  const sl = STATE.view === 'sauth', reg = STATE.auth === 'reg', g = id => ($('#' + id) ? $('#' + id).value.trim() : '');
+  const fail = m => { $('#abtn').disabled = false; $('#aerr').style.color = ''; $('#aerr').textContent = m; };
+  const email = g('a-id').toLowerCase(), pw = $('#a-pw').value;
+  $('#abtn').disabled = true;
+  if (!/^\S+@\S+\.\S+$/.test(email)) return fail('กรุณากรอกอีเมลให้ถูกต้อง');
+  if (!reg) {
+    const { data, error } = await db.auth.signInWithPassword({ email, password: pw });
+    if (error) return fail(/confirm/i.test(error.message) ? 'กรุณายืนยันอีเมลก่อนเข้าสู่ระบบ' : 'อีเมลหรือรหัสผ่านไม่ถูกต้อง');
+    if (!(await loadProfile(data.user))) return fail('ไม่พบข้อมูลบัญชี กรุณาติดต่อผู้ดูแลระบบ');
+    return afterLogin();
+  }
+  const name = g('a-name');
+  if (!/^[\p{L}\p{N}\p{M} .-]{2,40}$/u.test(name)) return fail((sl ? 'ชื่อร้านค้า' : 'ชื่อบัญชี') + 'ต้องยาว 2–40 ตัว ใช้ได้เฉพาะตัวอักษร ตัวเลข เว้นวรรค . -');
+  if (pw.length < 8) return fail('รหัสผ่านต้องยาวอย่างน้อย 8 ตัวอักษร');
+  if (sl && !/^\d{13}$/.test(g('a-tax'))) return fail('เลขทะเบียนนิติบุคคลต้องเป็นตัวเลข 13 หลัก');
+  if (sl && !g('a-inv')) return fail('กรุณากรอกรหัสทดลองสำหรับผู้ขาย');
+  if (!$('#a-ok').checked) return fail('กรุณายอมรับเงื่อนไขการให้บริการ');
+  const meta = sl ? { role: 'seller', name, shop: name, tax_id: g('a-tax'), invite: g('a-inv') } : { role: 'buyer', name };
+  const { data, error } = await db.auth.signUp({ email, password: pw, options: { data: meta } });
+  if (error) return fail(/already|registered/i.test(error.message) ? 'อีเมลนี้ถูกใช้งานแล้ว' : /database error/i.test(error.message) ? 'สมัครไม่สำเร็จ: รหัสทดลองไม่ถูกต้อง หรือชื่อร้านนี้ถูกใช้แล้ว' : error.message);
+  if (!data.session) { STATE.auth = 'login'; render(); return toast('สมัครสำเร็จ กรุณายืนยันอีเมลแล้วเข้าสู่ระบบ'); }
+  if (!(await loadProfile(data.user))) return fail('สร้างบัญชีไม่สำเร็จ กรุณาลองใหม่');
+  afterLogin();
+}
+function renderAuth() {
+  const sl = STATE.view === 'sauth', reg = STATE.auth === 'reg';
+  const f = (id, ph, t) => '<input id="' + id + '" type="' + (t || 'text') + '" placeholder="' + ph + '" autocomplete="off">';
+  let h = '<h3 style="margin:0 0 16px;font-weight:600">' + (reg ? (sl ? 'สมัครร้านค้าใหม่' : 'สมัครใหม่') : 'เข้าสู่ระบบ') + '</h3>';
+  if (reg) h += f('a-name', sl ? 'ชื่อร้านค้า' : 'ชื่อบัญชี / ห้องแล็บ');
+  h += f('a-id', 'อีเมล', 'email') + f('a-pw', reg ? 'รหัสผ่าน (อย่างน้อย 8 ตัวอักษร)' : 'รหัสผ่าน', 'password');
+  if (reg && sl) h += f('a-tax', 'เลขทะเบียนนิติบุคคล 13 หลัก') + f('a-inv', 'รหัสทดลองสำหรับผู้ขาย');
+  if (reg) h += '<label class="sm" style="display:flex;gap:6px;margin-bottom:8px"><input id="a-ok" type="checkbox" style="margin:3px 0 0">ยอมรับเงื่อนไขการให้บริการและนโยบายความเป็นส่วนตัว' + (sl ? ' และจะส่งเอกสารใบอนุญาตให้ทีมงานตรวจสอบ' : '') + '</label>';
+  h += '<div class="au-err" id="aerr"></div><button class="btn" id="abtn" onclick="doAuth()">' + (reg ? 'สมัครใหม่' : 'เข้าสู่ระบบ') + '</button>' +
+    (reg ? '' : '<div class="au-sw" style="margin-top:10px"><a onclick="forgotPw()">ลืมรหัสผ่าน?</a></div>') + '<div class="au-sw">' + (reg ? 'มีบัญชีแล้ว? <a onclick="STATE.auth=\'login\';render()">เข้าสู่ระบบ</a>' : 'ยังไม่มีบัญชี? <a onclick="STATE.auth=\'reg\';render()">สมัครใหม่</a>') + '</div>' +
+    '<div class="au-sw" style="margin-top:8px">' + (sl ? 'เป็นผู้ซื้อ? <a onclick="STATE.view=\'shop\';render()">ไปที่ BioSource</a>' : 'เป็นผู้ขาย? <a onclick="openSeller()">Seller Centre</a>') + ' · <a onclick="STATE.view=\'shop\';render()">ดูสินค้าก่อน</a></div>';
+  return '<div class="au-top"><div class="in"><div style="display:flex;align-items:center;gap:12px"><b style="font-size:22px;color:var(--orange)">' + LOGO + ' BioSource</b><span style="font-size:18px">' + (sl ? 'Seller Centre · ' : '') + (reg ? 'สมัครใหม่' : 'เข้าสู่ระบบ') + '</span></div>' +
+    '<a class="sm" style="color:var(--orange);cursor:pointer" onclick="toast(\'ศูนย์ช่วยเหลือกำลังจัดทำ\')">ต้องการความช่วยเหลือ?</a></div></div>' +
+    '<div class="au-bg"><div class="au-in"><div class="au-brand"><div style="font-size:54px;font-weight:700">' + LOGO + ' BioSource</div><div style="font-size:20px;margin-top:8px">' + (sl ? 'เปิดร้านขายสารสกัดเวชสำอางกับเรา' : 'ตลาดสารสกัดเวชสำอาง B2B') + '</div>' +
+    '<div style="opacity:.9;margin-top:6px">สำหรับโรงงาน OEM เจ้าของแบรนด์ ทีม R&amp;D และคลินิก</div></div><div class="au-card" onkeydown="if(event.key===\'Enter\')doAuth()">' + h + '</div></div></div>';
+}
+function renderUtilityBar() {
+  const u = STATE.me, sep = '<span class="div">|</span>';
+  const st = !u ? '' : u.role === 'buyer' ? ' (' + (STATE.v === 2 ? 'Verified ✔' : STATE.v === 1 ? 'รอตรวจใบอนุญาต' : 'ยังไม่ยืนยันใบอนุญาต') + ')' : u.role === 'seller' ? ' (ผู้ขาย)' : ' (แอดมิน)';
+  return '<div class="util-bar"><div class="util-inner"><div class="util-links"><a onclick="openSeller()">Seller Centre</a>' + sep + '<a onclick="STATE.view=\'sauth\';STATE.auth=\'reg\';render()">เปิดร้านค้า</a></div>' +
+    '<div class="util-links"><a onclick="toast(\'ไม่มีการแจ้งเตือนใหม่\')">🔔 การแจ้งเตือน</a>' + sep + '<a onclick="toast(\'ศูนย์ช่วยเหลือกำลังจัดทำ\')">❓ ช่วยเหลือ</a>' + sep + '<a onclick="toast(\'ขณะนี้รองรับภาษาไทยเท่านั้น\')">🌐 ไทย ▾</a>' + sep +
+    (u ? '<a onclick="STATE.view=\'me\';render()">👤 ' + u.name + st + '</a>' + sep + '<a onclick="logout()">ออกจากระบบ</a>' : '<a onclick="STATE.view=\'auth\';STATE.auth=\'reg\';render()">สมัครใหม่</a>' + sep + '<a onclick="STATE.view=\'auth\';STATE.auth=\'login\';render()">เข้าสู่ระบบ</a>') + '</div></div></div>';
+}
+function openUserSettings() {
+  const m = STATE.me; if (!m) return;
+  const buyerForm = m.role === 'buyer' ?
+    '<div class="panel"><b>📍 ข้อมูลจัดส่ง (จำเป็นก่อนสั่งซื้อ)</b>' +
+    '<div class="row"><input id="st-phone" maxlength="20" style="width:100%" placeholder="เบอร์โทรศัพท์ผู้รับ" value="' + esc(m.phone) + '"></div>' +
+    '<div class="row"><textarea id="st-addr" maxlength="500" rows="3" style="width:100%" placeholder="ชื่อผู้รับ/บริษัท และที่อยู่จัดส่งเต็ม พร้อมรหัสไปรษณีย์">' + esc(m.address) + '</textarea></div>' +
+    '<button class="btn" onclick="saveSettings()">บันทึกข้อมูลจัดส่ง</button></div>' : '';
+  openModal('<h3>⚙️ บัญชีของฉัน</h3><div class="panel"><div class="sm">ชื่อบัญชี</div><b>' + m.name + '</b><div class="sm" style="margin-top:8px">อีเมล</div><b>' + m.email + '</b><div class="sm" style="margin-top:8px">ประเภทบัญชี</div><b>' + ({ buyer: 'ผู้ซื้อ', seller: 'ผู้ขาย', admin: 'แอดมิน' }[m.role]) + '</b></div>' + buyerForm +
+    '<div class="row" style="justify-content:space-between"><button class="btn o" onclick="closeModal()">ปิด</button><button class="btn w" onclick="logout()">ออกจากระบบ</button></div>');
+}
+async function saveSettings() {
+  const phone = $('#st-phone').value.trim(), address = $('#st-addr').value.trim();
+  if (!/^[0-9+\- ]{8,20}$/.test(phone)) return toast('เบอร์โทรไม่ถูกต้อง (ตัวเลข 8-20 หลัก)');
+  if (address.length < 10 || address.length > 500) return toast('กรุณากรอกที่อยู่จัดส่งให้ครบถ้วน (10-500 ตัวอักษร)');
+  const { error } = await db.from('profiles').update({ phone, address }).eq('id', STATE.me.id);
+  if (error) return toast('บันทึกไม่สำเร็จ: ' + error.message);
+  STATE.me.phone = phone; STATE.me.address = address; closeModal(); render(); toast('บันทึกข้อมูลจัดส่งแล้ว');
+}
+async function forgotPw() {
+  const err = $('#aerr'), email = ($('#a-id').value || '').trim().toLowerCase();
+  if (!/^\S+@\S+\.\S+$/.test(email)) { err.style.color = ''; err.textContent = 'กรอกอีเมลก่อน แล้วกด "ลืมรหัสผ่าน?"'; return; }
+  const { error } = await db.auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname });
+  err.style.color = error ? '' : '#047857';
+  err.textContent = error ? 'ส่งอีเมลไม่สำเร็จ กรุณาลองใหม่ภายหลัง' : 'ถ้ามีบัญชีนี้ในระบบ จะส่งลิงก์ตั้งรหัสผ่านใหม่ไปที่อีเมลแล้ว';
+}
+function openNewPw() {
+  openModal('<h3>🔑 ตั้งรหัสผ่านใหม่</h3><div class="row"><input id="np1" type="password" style="width:100%" placeholder="รหัสผ่านใหม่ (อย่างน้อย 8 ตัวอักษร)"></div><div class="row"><button class="btn" onclick="saveNewPw()">บันทึกรหัสผ่านใหม่</button></div>');
+}
+async function saveNewPw() {
+  const pw = $('#np1').value;
+  if (pw.length < 8) return toast('รหัสผ่านต้องยาวอย่างน้อย 8 ตัวอักษร');
+  const { error } = await db.auth.updateUser({ password: pw });
+  if (error) return toast('ตั้งรหัสผ่านไม่สำเร็จ: ' + error.message);
+  closeModal(); history.replaceState(null, '', location.pathname);
+  const { data } = await db.auth.getUser();
+  if (data && data.user && await loadProfile(data.user)) afterLogin();
+  toast('ตั้งรหัสผ่านใหม่แล้ว');
 }
 
-async function approveSup(id, ok) {
-  const q = STATE.qSup.find(x => x.id === id);
-  STATE.qSup = STATE.qSup.filter(x => x.id !== id);
-  if (ok && q && q.pid) {
-    getProd(q.pid).ok = 1;
-    await db.from('products').update({ ok: 1 }).eq('id', q.pid);
-  }
-  render(); toast(ok ? 'อนุมัติใบอนุญาตฝั่งซัพพลายเออร์แล้ว' : 'ปฏิเสธคำขอแล้ว');
-  await db.from('licenses').update({ status: ok ? 'approved' : 'rejected' }).eq('id', id);
+async function checkout() {
+  if (!STATE.me) return needLogin();
+  if (STATE.me.role !== 'buyer') return toast('บัญชีนี้ไม่ใช่บัญชีผู้ซื้อ');
+  if (STATE.v !== 2) { closeModal(); openUploadLic(); return toast('กรุณายืนยันใบอนุญาตก่อนสั่งซื้อ'); }
+  if (!STATE.me.phone || !STATE.me.address) { closeModal(); openUserSettings(); return toast('กรุณากรอกเบอร์โทรและที่อยู่จัดส่งก่อนสั่งซื้อ'); }
+  const { data, error } = await db.rpc('create_orders', { items: STATE.cart.map(c => ({ pid: c.id, grams: c.g, qty: c.q })) });
+  if (error) return toast('สั่งซื้อไม่สำเร็จ: ' + error.message);
+  const os = (data || []).map(applyOrder); STATE.cart = []; render();
+  if (os.length) openPromptPayQR(os[0].id);
 }
+function openPromptPayQR(id) {
+  const o = STATE.orders.find(x => x.id === id); if (!o) return;
+  const grp = STATE.orders.filter(x => o.gid ? x.gid === o.gid && x.status === 'topay' : x.id === o.id);
+  const sum = grp.reduce((a, x) => a + x.total, 0);
+  const head = '<h3 style="margin-top:0">💳 ชำระเงิน</h3>' +
+    '<div class="panel" style="text-align:center;background:#fafafa"><div class="sm">คำสั่งซื้อ ' + grp.length + ' รายการ · รหัส ' + grp.map(x => x.id).join(', ') + '</div>' +
+    '<div style="font-size:26px;font-weight:700;color:var(--orange)">' + fmt(sum) + '</div></div>';
+  if (STATE.trial) {
+    openModal(head +
+      '<div class="panel" style="background:#fff7e6;border-color:#f5c26b"><b>⚠️ โหมดทดลอง</b><div class="sm" style="margin-top:4px">ระบบยังไม่ได้เชื่อมต่อการรับเงินจริง การกดยืนยันด้านล่างเป็นเพียงการทดสอบขั้นตอน ไม่มีการตัดเงินจริง</div></div>' +
+      '<div class="row" style="justify-content:center;margin-top:14px"><button class="btn" style="padding:10px 24px" onclick="payGroup(\'' + o.id + '\')">✔ ยืนยันชำระเงิน (ทดลอง)</button><button class="btn o" onclick="openOrdersModal(\'topay\')">ย้อนกลับ</button></div>');
+  } else {
+    openModal(head +
+      '<div class="panel"><b>' + esc(CONFIG.payTitle) + '</b>' + CONFIG.payLines.map(t => '<div class="sm" style="margin-top:6px">' + esc(t) + '</div>').join('') + '</div>' +
+      '<div class="sm">เมื่อทีมงานตรวจยอดเงินเข้าบัญชีแล้ว สถานะจะเปลี่ยนเป็น "ที่ต้องจัดส่ง" โดยอัตโนมัติ</div>' +
+      '<div class="row" style="justify-content:center;margin-top:14px"><button class="btn" onclick="openOrdersModal(\'topay\')">เข้าใจแล้ว</button></div>');
+  }
+}
+async function payGroup(id) {
+  const o = STATE.orders.find(x => x.id === id); if (!o) return;
+  for (const x of STATE.orders.filter(y => o.gid ? y.gid === o.gid && y.status === 'topay' : y.id === o.id)) {
+    const { data, error } = await db.rpc('advance_order', { oid: x.id, act: 'pay' });
+    if (error) return toast('ชำระไม่สำเร็จ: ' + error.message);
+    applyOrder(data);
+  }
+  closeModal(); render(); toast('บันทึกการชำระเงิน (โหมดทดลอง) แล้ว');
+}
+async function cancelOrder(id) {
+  if (!confirm('ยืนยันยกเลิกคำสั่งซื้อนี้?')) return;
+  const { data, error } = await db.rpc('advance_order', { oid: id, act: 'cancel' });
+  if (error) return toast('ยกเลิกไม่สำเร็จ: ' + error.message);
+  applyOrder(data); openOrdersModal('topay'); render(); toast('ยกเลิกคำสั่งซื้อแล้ว');
+}
+async function adminPay(id) {
+  if (!confirm('ยืนยันว่าตรวจสอบยอดเงินเข้าบัญชีครบถ้วนแล้ว?')) return;
+  const { data, error } = await db.rpc('advance_order', { oid: id, act: 'pay' });
+  if (error) return toast('ไม่สำเร็จ: ' + error.message);
+  applyOrder(data); render(); toast('ยืนยันรับเงินแล้ว แจ้งร้านค้าให้จัดส่งได้');
+}
+
+async function confirmReceive(id) {
+  const { data, error } = await db.rpc('advance_order', { oid: id, act: 'receive' });
+  if (error) return toast('ไม่สำเร็จ: ' + error.message); applyOrder(data); closeModal(); render(); toast('ยืนยันรับสินค้าเรียบร้อย');
+}
+function shipOrder(oid) { openModal('<h3>🚚 จัดส่งพัสดุ</h3><div class="row"><input id="trk" style="width:100%" placeholder="เลขพัสดุ (Tracking)"></div><div class="row"><button class="btn" onclick="doShip(\'' + oid + '\')">ยืนยันจัดส่ง</button><button class="btn o" onclick="closeModal()">ยกเลิก</button></div>'); }
+async function doShip(oid) {
+  const { data, error } = await db.rpc('advance_order', { oid, act: 'ship', track: $('#trk').value.trim() });
+  if (error) return toast('ไม่สำเร็จ: ' + error.message); applyOrder(data); closeModal(); render(); toast('อัปเดตสถานะจัดส่งแล้ว');
+}
+function copyTrk(el) { if (navigator.clipboard) navigator.clipboard.writeText(el.dataset.t); toast('คัดลอกเลขพัสดุแล้ว'); }
+
+async function startChatWithShop(shop) {
+  if (!STATE.me) return needLogin();
+  let ch = STATE.chats.find(c => c.shop === shop);
+  if (!ch) {
+    const { data, error } = await db.from('chats').insert({ shop, buyer_id: STATE.me.id, buyer: STATE.me.name }).select().single();
+    if (error) return toast('เปิดแชทไม่สำเร็จ: ' + error.message);
+    ch = { id: data.id, shop: esc(data.shop), buyer: esc(data.buyer), msgs: [] }; STATE.chats.push(ch);
+  }
+  STATE.activeChatId = ch.id; openChatModal('buyer');
+}
+async function sendChat(viewer, cid) {
+  const txt = $('#cmsg').value.trim(); if (!txt) return;
+  const { error } = await db.from('chat_messages').insert({ chat_id: cid, from_role: viewer, text: txt });
+  if (error) return toast('ส่งข้อความไม่สำเร็จ: ' + error.message);
+  STATE.chats.find(c => c.id === cid).msgs.push({ from: viewer, text: esc(txt) }); openChatModal(viewer);
+}
+
+async function submitLic() {
+  const f = $('#lf') && $('#lf').files[0];
+  if (!f) return toast('กรุณาแนบไฟล์เอกสารใบอนุญาต');
+  if (f.size > 10e6) return toast('ไฟล์ต้องไม่เกิน 10 MB');
+  const vt = $('#vt').value, path = STATE.me.id + '/' + Date.now() + '_' + f.name.replace(/[^\w.\-]/g, '_');
+  const up = await db.storage.from('documents').upload(path, f);
+  if (up.error) return toast('อัปโหลดไม่สำเร็จ: ' + up.error.message);
+  const { error } = await db.rpc('submit_buyer_license', { btype: vt, docname: f.name, path });
+  if (error) return toast('ส่งเอกสารไม่สำเร็จ: ' + error.message);
+  STATE.vt = vt; STATE.v = 1; closeModal(); render(); toast('ส่งเอกสารแล้ว รอทีมงานตรวจสอบ');
+}
+async function viewLic(path) { const { data, error } = await db.storage.from('documents').createSignedUrl(path, 300); if (error) return toast('เปิดไฟล์ไม่ได้: ' + error.message); window.open(data.signedUrl, '_blank', 'noopener'); }
+async function reviewLic(id, ok) {
+  const { error } = await db.rpc('review_license', { lid: id, approve: ok });
+  if (error) return toast('ไม่สำเร็จ: ' + error.message);
+  await initSupabaseData(); toast(ok ? 'อนุมัติแล้ว' : 'ปฏิเสธแล้ว');
+}
+function approveBuyer(id, ok) { return reviewLic(id, ok); }
+function approveSup(id, ok) { return reviewLic(id, ok); }
+
+function chkSupDoc() { const a = $('#f-coa'), b = $('#f-msds'); $('#sbtn').disabled = !(a && b && a.files[0] && b.files[0]); }
+async function addSupProd() {
+  const m = STATE.me; if (!m || m.role !== 'seller') return;
+  const n = $('#sn').value.trim(), p = +$('#sp').value, c = +$('#sc').value || Math.round(p * 0.5), cat = $('#sc_cat').value;
+  const fc = $('#f-coa').files[0], fm = $('#f-msds').files[0], fi = STATE.supNewFile;
+  if (!n || n.length > 150 || !(p > 0) || !fc || !fm) return toast('กรอกชื่อ ราคา และแนบไฟล์ COA/MSDS ให้ครบ');
+  if (!['white', 'acne', 'aging', 'pres', 'nat'].includes(cat)) return toast('กรุณาเลือกหมวดหมู่สินค้า');
+  if (fc.type !== 'application/pdf' || fm.type !== 'application/pdf') return toast('ไฟล์ COA/MSDS ต้องเป็น PDF');
+  if (fc.size > 10e6 || fm.size > 10e6) return toast('ไฟล์ต้องไม่เกิน 10 MB');
+  $('#sbtn').disabled = true;
+  const ins = await db.from('products').insert({ n, i: $('#si').value.trim() || '-', c: cat, s: m.shop, seller_id: m.id, p, cost: c, k: n }).select().single();
+  if (ins.error) { $('#sbtn').disabled = false; return toast('บันทึกสินค้าไม่สำเร็จ: ' + ins.error.message); }
+  const data = ins.data, base = m.id + '/' + data.id, pc = base + '_COA.pdf', pm = base + '_MSDS.pdf';
+  let ipath = null, imgUrl = null;
+  const u1 = await db.storage.from('coa').upload(pc, fc, { contentType: 'application/pdf' });
+  const u2 = await db.storage.from('coa').upload(pm, fm, { contentType: 'application/pdf' });
+  let err = u1.error || u2.error;
+  if (!err && fi) {
+    ipath = base + '_' + Date.now() + (fi.type === 'image/png' ? '.png' : fi.type === 'image/webp' ? '.webp' : '.jpg');
+    const u3 = await db.storage.from('product-images').upload(ipath, fi, { contentType: fi.type });
+    if (u3.error) err = u3.error; else imgUrl = db.storage.from('product-images').getPublicUrl(ipath).data.publicUrl;
+  }
+  if (!err && imgUrl) { const up = await db.from('products').update({ img: imgUrl }).eq('id', data.id); err = up.error; }
+  if (!err) { const lic = await db.from('licenses').insert({ user_id: m.id, role: 'sup', name: m.shop, doc: 'ลงขายสารใหม่: ' + n + ' (แนบ COA/MSDS แล้ว)', pid: data.id }); err = lic.error; }
+  if (err) {
+    await db.storage.from('coa').remove([pc, pm]);
+    if (ipath) await db.storage.from('product-images').remove([ipath]);
+    await db.from('products').delete().eq('id', data.id);
+    $('#sbtn').disabled = false; return toast('ลงขายไม่สำเร็จ: ' + err.message);
+  }
+  PRODUCTS.push(normProd({ ...data, img: imgUrl }));
+  if (STATE.supNewImg) URL.revokeObjectURL(STATE.supNewImg);
+  STATE.supNewImg = ''; STATE.supNewFile = null; STATE.supTab = 'products'; render();
+  toast('ส่งสินค้าให้แอดมินตรวจเอกสารแล้ว');
+}
+async function delSupProd(id) {
+  const p = PRODUCTS.find(x => x.id === id);
+  if (!p || p.ok || !STATE.me || p.seller_id !== STATE.me.id) return;
+  if (!confirm('ลบสินค้านี้ออกจากรายการรอตรวจ?')) return;
+  const { error } = await db.from('products').delete().eq('id', id);
+  if (error) return toast('ลบไม่สำเร็จ: ' + error.message);
+  await db.from('licenses').delete().eq('pid', id).eq('status', 'pending');
+  await db.storage.from('coa').remove([STATE.me.id + '/' + id + '_COA.pdf', STATE.me.id + '/' + id + '_MSDS.pdf']);
+  PRODUCTS = PRODUCTS.filter(x => x.id !== id); render(); toast('ลบรายการแล้ว');
+}
+
+function openDoc(id, kind) {
+  const p = PRODUCTS.find(x => x.id === id);
+  if (!p || !p.seller_id) return toast('สินค้านี้ยังไม่มีไฟล์ ' + kind + ' ในระบบ');
+  window.open(db.storage.from('coa').getPublicUrl(p.seller_id + '/' + id + '_' + kind + '.pdf').data.publicUrl, '_blank', 'noopener');
+}
+function monthlyData() {
+  const th = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'], now = new Date(), out = [];
+  for (let k = 5; k >= 0; k--) { const d = new Date(now.getFullYear(), now.getMonth() - k, 1); out.push({ key: d.getFullYear() * 12 + d.getMonth(), lbl: th[d.getMonth()], val: 0 }); }
+  STATE.orders.filter(o => o.status !== 'topay' && o.status !== 'cancelled' && o.created).forEach(o => { const d = new Date(o.created), b = out.find(x => x.key === d.getFullYear() * 12 + d.getMonth()); if (b) b.val += o.total; });
+  const mx = Math.max(1, ...out.map(x => x.val)); out.forEach(x => { x.pct = Math.max(2, Math.round(x.val / mx * 100)); }); return out;
+}
+// ===== แชทแบบเรียลไทม์ =====
+let _rt = null, _rtTimer = null;
+function startRealtime() {
+  stopRealtime(); if (!STATE.me) return;
+  _rt = db.channel('bs-chat')
+    .on('postgres_changes', { event: 'INSERT', schema: 'public', table: 'chat_messages' }, onChatEvt)
+    .on('postgres_changes', { event: 'INSERT', schema: 'public', table: 'chats' }, onChatEvt)
+    .subscribe();
+}
+function stopRealtime() { if (_rt) { db.removeChannel(_rt); _rt = null; } }
+function onChatEvt() { clearTimeout(_rtTimer); _rtTimer = setTimeout(refreshChats, 400); }
+async function refreshChats() {
+  if (!STATE.me) return;
+  const before = STATE.chats.reduce((a, c) => a + c.msgs.length, 0) + STATE.chats.length;
+  const c = await db.from('chats').select('*').order('id'); const chats = c.data || []; let msgs = [];
+  if (chats.length) { const r = await db.from('chat_messages').select('*').in('chat_id', chats.map(x => x.id)).order('id'); msgs = r.data || []; }
+  STATE.chats = chats.map(x => ({ id: x.id, shop: esc(x.shop), buyer: esc(x.buyer), msgs: msgs.filter(y => y.chat_id === x.id).map(y => ({ from: y.from_role, text: esc(y.text) })) }));
+  const after = STATE.chats.reduce((a, c2) => a + c2.msgs.length, 0) + STATE.chats.length;
+  if (after === before) return;
+  const box = $('#cbox'), cur = STATE.chats.find(x => x.id === STATE.activeChatId);
+  const viewer = STATE.me.role === 'seller' ? 'sup' : 'buyer';
+  if (box && cur && $('#mod').style.display === 'flex') { box.innerHTML = cur.msgs.map(m => '<div class="' + (m.from === viewer ? 'msg me' : 'msg ot') + '">' + m.text + '</div>').join(''); box.scrollTop = box.scrollHeight; }
+  else toast('💬 มีข้อความใหม่');
+  if (STATE.view === 'sup-app' && STATE.supTab === 'chat') render();
+}
+
+async function boot() {
+  render();
+  db.auth.onAuthStateChange(ev => {
+    if (ev === 'SIGNED_OUT' && STATE.me) { STATE.me = null; STATE.v = 0; stopRealtime(); render(); }
+    if (ev === 'PASSWORD_RECOVERY') setTimeout(openNewPw, 0);
+  });
+  const { data } = await db.auth.getSession();
+  if (data.session) await loadProfile(data.session.user);
+  await initSupabaseData();
+  if (STATE.me) startRealtime();
+  if (location.hash === '#admin' && STATE.me && STATE.me.role === 'admin') { STATE.view = 'dev-app'; render(); }
+}
+
+addEventListener('hashchange', () => { if (location.hash === '#admin' && STATE.me && STATE.me.role === 'admin') { STATE.view = 'dev-app'; render(); } });
 
 function render() {
+  const m = STATE.me, v = STATE.view;
+  if (v === 'me' && !m) STATE.view = 'auth';
+  else if (v === 'sup-app' && !(m && m.role === 'seller')) STATE.view = 'sauth';
+  else if (v === 'dev-app' && !(m && m.role === 'admin')) STATE.view = 'shop';
+  else if (v === 'sup-login') STATE.view = 'sauth';
+  else if (v === 'dev-login') STATE.view = 'shop';
+  if (m && STATE.view === 'auth') STATE.view = 'shop';
+  if (STATE.view === 'auth' || STATE.view === 'sauth') { $('#root').innerHTML = renderAuth(); return; }
   if (STATE.view === 'shop') $('#root').innerHTML = renderShopHome();
   else if (STATE.view === 'storefront') $('#root').innerHTML = renderStorefrontPage();
   else if (STATE.view === 'me') $('#root').innerHTML = renderMePage();
-  else if (STATE.view === 'sup-login') $('#root').innerHTML = renderPortalLogin('sup');
   else if (STATE.view === 'sup-app') $('#root').innerHTML = renderSupplierApp();
-  else if (STATE.view === 'dev-login') $('#root').innerHTML = renderPortalLogin('dev');
   else if (STATE.view === 'dev-app') $('#root').innerHTML = renderDevApp();
 }
 
-render();
-initSupabaseData();
+boot();
 </script>
 </body>
 </html>
